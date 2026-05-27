@@ -1,15 +1,15 @@
 ---
 title: "Other Weaknesses"
-description: "344 recently disclosed Other Weaknesses advisories."
+description: "397 recently disclosed Other Weaknesses advisories."
 sidebar:
-  order: 2
+  order: 1
   badge:
-    text: "344"
+    text: "397"
 ---
 
-**344** advisories classified as **Other Weaknesses**, disclosed between **2026-05-16** and **2026-05-27**.
+**397** advisories classified as **Other Weaknesses**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 25 · <span class="sev sev-high">high</span> 127 · <span class="sev sev-moderate">moderate</span> 129 · <span class="sev sev-low">low</span> 53
+Severity breakdown: <span class="sev sev-critical">critical</span> 27 · <span class="sev sev-high">high</span> 149 · <span class="sev sev-moderate">moderate</span> 153 · <span class="sev sev-low">low</span> 56
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -38,6 +38,8 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 25 · <span c
 | <span class="sev sev-critical">critical</span> | Malicious dropper in mistralai 2.4.6 PyPI package | pip: mistralai | [GHSA-wx9m-wx4f-4cmg](https://github.com/advisories/GHSA-wx9m-wx4f-4cmg) | 2026-05-18 |
 | <span class="sev sev-critical">critical</span> | SGLangs multimodal generation runtime is vulnerable to an unauthenticated path traversal... | — | [CVE-2026-7302](https://github.com/advisories/GHSA-qwrp-wghp-94q2) | 2026-05-18 |
 | <span class="sev sev-critical">critical</span> | Crypt::OpenSSL::PKCS12 versions through 1.94 for Perl truncates passwords with embedded NULLs. ... | — | [CVE-2026-8721](https://github.com/advisories/GHSA-hh8h-hxcj-2pm7) | 2026-05-17 |
+| <span class="sev sev-critical">critical</span> | A supply chain attack compromised the official installation packages of DAEMON Tools Lite ... | — | [CVE-2026-8398](https://github.com/advisories/GHSA-rm3r-35x9-jv93) | 2026-05-15 |
+| <span class="sev sev-critical">critical</span> | Unrestricted IP address binding in the AMD Device Metrics Exporter (ROCm ecosystem) could allow a... | — | [CVE-2026-0481](https://github.com/advisories/GHSA-g7c7-634v-gp3r) | 2026-05-15 |
 | <span class="sev sev-high">high</span> | Symfony Vulnerable to Identity Spoofing via Unanchored DN Regex in X509Authenticator | composer: symfony/security-http | [CVE-2026-45063](https://github.com/advisories/GHSA-ph86-p8f6-f9r2) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | IBM Operations Analytics - Log Analysis  and IBM SmartCloud Analytics - Log Analysis uses default... | — | [CVE-2026-7365](https://github.com/advisories/GHSA-9mxp-rq8m-qq98) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | IBM Netezza Performance Server Replication Services 3.0.2.0 through 3.0.5.0 allows an attacker... | — | [CVE-2026-3623](https://github.com/advisories/GHSA-wwj4-rjmm-2rvv) | 2026-05-27 |
@@ -165,6 +167,28 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 25 · <span c
 | <span class="sev sev-high">high</span> | VX Search 13.5.28 contains an unquoted service path vulnerability in both VX Search Server and VX... | — | [CVE-2021-47974](https://github.com/advisories/GHSA-2jpw-mvcx-5wqh) | 2026-05-16 |
 | <span class="sev sev-high">high</span> | Color Notes 1.4 contains a denial of service vulnerability that allows attackers to crash the... | — | [CVE-2021-47969](https://github.com/advisories/GHSA-f83w-w68r-f82v) | 2026-05-16 |
 | <span class="sev sev-high">high</span> | Sticky Notes &amp; Color Widgets 1.4.2 contains a denial of service vulnerability that allows... | — | [CVE-2021-47972](https://github.com/advisories/GHSA-6vpc-p46x-xmf7) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | Advanced System Care Service 13.0.0.157 contains an unquoted service path vulnerability in the... | — | [CVE-2020-37232](https://github.com/advisories/GHSA-q6rm-5g26-w39w) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | Syncplify.me Server! 5.0.37 contains an unquoted service path vulnerability in the... | — | [CVE-2020-37230](https://github.com/advisories/GHSA-w62m-j7rv-p5ff) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | Privacy Drive 3.17.0 contains an unquoted service path vulnerability in the pdsvc.exe service... | — | [CVE-2020-37231](https://github.com/advisories/GHSA-r472-vxph-wqrf) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | OKI sPSV Port Manager 1.0.41 contains an unquoted service path vulnerability in the sPSVOpLclSrv... | — | [CVE-2020-37229](https://github.com/advisories/GHSA-43wj-g2f9-3cg4) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | Trog::TOTP versions before 1.006 for Perl generate secrets using rand.  Secrets were generated... | — | [CVE-2026-46474](https://github.com/advisories/GHSA-x5pc-h62r-4rgx) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | epa4all-client: TLS Certificate Validation Disabled in Production | maven: com.oviva.telematik:epa4all-client | [CVE-2026-45574](https://github.com/advisories/GHSA-5hhf-xmfx-4vvr) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | goshs: SSH host key verification disabled, allowing transparent MITM of every tunnelled HTTP request | go: goshs.de/goshs/v2 | [GHSA-mxg3-432p-mr72](https://github.com/advisories/GHSA-mxg3-432p-mr72) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | nimiq-keys: Unchecked Ed25519 signature length in TaggedPublicKey::verify causes remote node panic via DHT | rust: nimiq-keys | [CVE-2026-40092](https://github.com/advisories/GHSA-27w2-87xv-37c6) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | A buffer underflow vulnerability has been identified in the ogg123 utility from the vorbis-tools... | — | [CVE-2026-34253](https://github.com/advisories/GHSA-45fh-4474-xc77) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Improper isolation of VCN-JPEG HW register space could allow a malicious Guest Virtual Machine ... | — | [CVE-2024-36323](https://github.com/advisories/GHSA-r92r-8g7f-hqj2) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Improper isolation of shared resources within the CPU operation cache on Zen 2-based products... | — | [CVE-2025-54518](https://github.com/advisories/GHSA-wrmr-crjv-w33g) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | A DLL hijacking vulnerability in the AMD Cleanup Utility could allow an attacker to achieve... | — | [CVE-2024-36333](https://github.com/advisories/GHSA-hvrx-7h2h-759x) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Rapid7 Metasploit Pro is vulnerable to a local privilege escalation attack that allows users to... | — | [CVE-2026-7373](https://github.com/advisories/GHSA-q6qj-wmmg-cc85) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | MLflow: unauthenticated access to certain FastAPI routes | pip: mlflow | [CVE-2026-2652](https://github.com/advisories/GHSA-75cm-x2w3-8mgf) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | An unchecked return value within the AMD Platform Management Framework (PMF)  could allow an... | — | [CVE-2025-0028](https://github.com/advisories/GHSA-72v7-rm66-2gr3) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | An unchecked return value within the AMD Platform Management Framework (PMF) could allow an... | — | [CVE-2025-29938](https://github.com/advisories/GHSA-mh6f-jq3x-vvpv) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Improperly preserved integrity of hardware configuration state during a power save/restore... | — | [CVE-2023-31316](https://github.com/advisories/GHSA-xm8p-xfwc-w7p6) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Improper Input Validation in the AMD RAID driver could allow an attacker to point to an arbitrary... | — | [CVE-2024-21962](https://github.com/advisories/GHSA-648g-6726-528f) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Inappropriate implementation in Media in Google Chrome on iOS prior to 148.0.7778.168 allowed a... | — | [CVE-2026-8585](https://github.com/advisories/GHSA-jwm6-pr74-mmpq) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Integer overflow in Fonts in Google Chrome prior to 148.0.7778.168 allowed a remote attacker to... | — | [CVE-2026-8577](https://github.com/advisories/GHSA-jv86-hcwp-f7cf) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Integer overflow in Codecs in Google Chrome on Windows prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8573](https://github.com/advisories/GHSA-2mp2-jw3g-m6fw) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Insufficient policy enforcement in GPU in Google Chrome on Android prior to 148.0.7778.168... | — | [CVE-2026-8571](https://github.com/advisories/GHSA-mgqf-qh5m-w5xx) | 2026-05-14 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was detected in TeamSpeak 3 Server up to 3.13.7. This issue affects some unknown... | — | [CVE-2026-4392](https://github.com/advisories/GHSA-jfq9-pq7p-655w) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | A flaw was found in Samba’s vfs_worm module. The module is intended to provide write-once, read... | — | [CVE-2026-2340](https://github.com/advisories/GHSA-m6w2-p258-gxqp) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | IBM Operations Analytics - Log Analysis 1.3.5.0, 1.3.5.1, 1.3.5.2, 1.3.5.3, 1.3.6.0, 1.3.6.1, 1.3... | — | [CVE-2024-40684](https://github.com/advisories/GHSA-4r8h-x6h9-22vx) | 2026-05-27 |
@@ -294,6 +318,30 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 25 · <span c
 | <span class="sev sev-medium">medium</span> | Mattermost Desktop App versions &lt;=6.1 6.0.1 5.4.13.0 fail to prevent an invalid URL from loading... | — | [CVE-2026-3471](https://github.com/advisories/GHSA-fhqj-97rr-gvhp) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | Mattermost versions 11.5.x &lt;= 11.5.1, 10.11.x &lt;= 10.11.13, 11.4.x &lt;= 11.4.3 fail to validate 7zip... | — | [CVE-2026-6340](https://github.com/advisories/GHSA-cjm8-jxpw-g43m) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was determined in Metasoft 美特软件 MetaCRM up to 6.4.0 Beta06. This impacts an... | — | [CVE-2026-8758](https://github.com/advisories/GHSA-65gp-g5gj-7rfh) | 2026-05-17 |
+| <span class="sev sev-medium">medium</span> | Mattermost versions 11.5.x &lt;= 11.5.1, 10.11.x &lt;= 10.11.13, 11.4.x &lt;= 11.4.3 Fail to validate the... | — | [CVE-2026-4054](https://github.com/advisories/GHSA-j76w-p754-g2w7) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Medical Management System a81df1ce700a9662cb136b27af47f4cbde64156b is vulnerable to Insecure... | — | [CVE-2025-67437](https://github.com/advisories/GHSA-jqhf-vgh2-rgh2) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | *  Countermeasures for DPA within SYMCRYPTO engine on SixG301xxx devices are not sufficiently... | — | [CVE-2025-14972](https://github.com/advisories/GHSA-6cr3-m628-79px) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Improper handling of insufficient privileges in the AMD Secure Processor (ASP) could allow an... | — | [CVE-2025-54511](https://github.com/advisories/GHSA-w6gm-fvfm-9m36) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Use of uninitialized resource within the AMD Platform Management Framework (PMF) could allow an... | — | [CVE-2025-48513](https://github.com/advisories/GHSA-p7c5-wcmh-3ww2) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Improper access control between the Joint Test Action Group (JTAG) and Advanced Extensible... | — | [CVE-2025-0040](https://github.com/advisories/GHSA-f3qw-fm2w-5856) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Improper cleanup of shared register resources in GPU firmware could allow an admin-privileged... | — | [CVE-2026-0427](https://github.com/advisories/GHSA-j384-fpqm-4mmh) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Improper isolation of GPU HW register space could allow a privileged attacker in malicious Guest... | — | [CVE-2024-36332](https://github.com/advisories/GHSA-m46g-q7wf-27rp) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | A System Management Mode (SMM) handler could perform a callout to code located in non-SMM... | — | [CVE-2026-0438](https://github.com/advisories/GHSA-783m-hm3h-gh75) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Improper validation in Power Management Firmware (PMFW) may allow an attacker with privileges to... | — | [CVE-2023-31309](https://github.com/advisories/GHSA-5795-vv4x-p665) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Improper input validation in the AMD OverDrive (AOD) System Management Mode (SMM) module could... | — | [CVE-2024-36345](https://github.com/advisories/GHSA-jqj3-2m78-576h) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Inappropriate implementation in Chromoting in Google Chrome prior to 148.0.7778.168 allowed a... | — | [CVE-2026-8586](https://github.com/advisories/GHSA-v69h-h5h3-8pcv) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Inappropriate implementation in Views in Google Chrome on iOS prior to 148.0.7778.168 allowed a... | — | [CVE-2026-8584](https://github.com/advisories/GHSA-f8mq-ccrq-xvwx) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Object lifecycle issue in Dawn in Google Chrome prior to 148.0.7778.168 allowed a remote attacker... | — | [CVE-2026-8582](https://github.com/advisories/GHSA-6w53-h492-p28f) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Insufficient policy enforcement in WebXR in Google Chrome on Android prior to 148.0.7778.168... | — | [CVE-2026-8583](https://github.com/advisories/GHSA-fh3c-f7qc-x6w8) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Incorrect security UI in Fullscreen in Google Chrome prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8561](https://github.com/advisories/GHSA-qf67-qcvf-27gx) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Integer overflow in Internationalization in Google Chrome on Windows prior to 148.0.7778.168... | — | [CVE-2026-8559](https://github.com/advisories/GHSA-8h23-fq5j-c3x6) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Insufficient policy enforcement in Payments in Google Chrome on Android prior to 148.0.7778.168... | — | [CVE-2026-8566](https://github.com/advisories/GHSA-r6x2-rrqv-8cp8) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Incorrect security UI in Downloads in Google Chrome on Android and Mac prior to 148.0.7778.168... | — | [CVE-2026-8564](https://github.com/advisories/GHSA-xjfj-rmm4-g627) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Side-channel information leakage in Navigation in Google Chrome prior to 148.0.7778.168 allowed a... | — | [CVE-2026-8562](https://github.com/advisories/GHSA-78r2-4fcw-vg59) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Integer overflow in ANGLE in Google Chrome on Windows prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8567](https://github.com/advisories/GHSA-j5qm-c5w8-5g85) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Inappropriate implementation in CORS in Google Chrome on Linux and ChromeOS prior to 148.0.7778... | — | [CVE-2026-8576](https://github.com/advisories/GHSA-qgrp-rj4f-64xh) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Insufficient policy enforcement in IFrame Sandbox in Google Chrome on Windows prior to 148.0.7778... | — | [CVE-2026-8563](https://github.com/advisories/GHSA-g2gq-v6g9-5365) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Inappropriate implementation in Downloads in Google Chrome on Mac prior to 148.0.7778.168 allowed... | — | [CVE-2026-8565](https://github.com/advisories/GHSA-hcjh-qfp6-29c4) | 2026-05-14 |
 | <span class="sev sev-low">low</span> | Improper preservation of permissions vulnerability in Archiving Push functionality in Synology... | — | [CVE-2024-47270](https://github.com/advisories/GHSA-cfcq-c7c3-chpj) | 2026-05-27 |
 | <span class="sev sev-low">low</span> | A security vulnerability has been detected in GPAC up to 2.4.0. Affected by this issue is the... | — | [CVE-2026-9572](https://github.com/advisories/GHSA-77xc-cwff-62wp) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A security flaw has been discovered in GPAC up to 2.4.0. Affected is the function MergeFragment... | — | [CVE-2026-9567](https://github.com/advisories/GHSA-8h6c-5qr8-7wvp) | 2026-05-26 |
@@ -347,6 +395,9 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 25 · <span c
 | <span class="sev sev-low">low</span> | A flaw has been found in Open5GS up to 2.7.6. This impacts the function... | — | [CVE-2026-8730](https://github.com/advisories/GHSA-8hvv-fjpf-3cxr) | 2026-05-17 |
 | <span class="sev sev-low">low</span> | A security vulnerability has been detected in Open5GS up to 2.7.7. The impacted element is the... | — | [CVE-2026-8728](https://github.com/advisories/GHSA-cgrm-wwh5-v7w8) | 2026-05-17 |
 | <span class="sev sev-low">low</span> | A vulnerability was detected in Open5GS up to 2.7.7. This affects an unknown function in the... | — | [CVE-2026-8729](https://github.com/advisories/GHSA-4r7x-pm54-qxq9) | 2026-05-17 |
+| <span class="sev sev-low">low</span> | Mattermost versions 11.5.x &lt;= 11.5.1, 10.11.x &lt;= 10.11.13 fail to enforce the PostEditTimeLimit... | — | [CVE-2026-4053](https://github.com/advisories/GHSA-hw87-6jcq-9f8q) | 2026-05-15 |
+| <span class="sev sev-low">low</span> | Insufficient policy enforcement in Network in Google Chrome on Android prior to 148.0.7778.168... | — | [CVE-2026-8572](https://github.com/advisories/GHSA-3fwf-96rh-jr6w) | 2026-05-14 |
+| <span class="sev sev-low">low</span> | Insufficient policy enforcement in AI in Google Chrome prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8568](https://github.com/advisories/GHSA-3j3h-g4g8-qvq9) | 2026-05-14 |
 | <span class="sev sev-unknown">unknown</span> | IO::Uncompress::Unzip versions before 2.215 for Perl propagate uncaught exception when parsing... | — | [CVE-2025-15649](https://github.com/advisories/GHSA-hcq9-8v5x-mqjp) | 2026-05-27 |
 | <span class="sev sev-unknown">unknown</span> | IO::Uncompress::Unzip versions before 2.220 for Perl allow CPU exhaustion via per-byte read loop... | — | [CVE-2026-48959](https://github.com/advisories/GHSA-7vxx-5gqr-7r44) | 2026-05-27 |
 | <span class="sev sev-unknown">unknown</span> | IO::Compress versions from 2.207 before 2.220 for Perl ship a zipdetails CLI tool that crashes... | — | [CVE-2026-48961](https://github.com/advisories/GHSA-hjrw-gmwj-xc9c) | 2026-05-27 |
@@ -357,3 +408,5 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 25 · <span c
 | <span class="sev sev-unknown">unknown</span> | Improper Isolation or Compartmentalization vulnerability in Apache Syncope.  An administrator... | — | [CVE-2026-42782](https://github.com/advisories/GHSA-gq7g-vg2q-jvq3) | 2026-05-26 |
 | <span class="sev sev-unknown">unknown</span> | Catalyst::Plugin::Authentication versions through 0.10024 for Perl  is susceptible to timing... | — | [CVE-2026-5091](https://github.com/advisories/GHSA-37jv-v9vv-wxwv) | 2026-05-22 |
 | <span class="sev sev-unknown">unknown</span> | (Externally Controlled Reference to a Resource in Another Sphere), (Authorization Bypass Through... | — | [CVE-2026-45760](https://github.com/advisories/GHSA-q8ch-jx67-q52x) | 2026-05-21 |
+| <span class="sev sev-unknown">unknown</span> | Crypt::DSA versions through 1.19 for Perl use 2-args open, allowing existing files to be modified. | — | [CVE-2026-8704](https://github.com/advisories/GHSA-5cq6-9f97-wjwx) | 2026-05-16 |
+| <span class="sev sev-unknown">unknown</span> | Crypt::DSA versions before 1.20 for Perl generate seeds using rand.  Seeds were generated using... | — | [CVE-2026-8700](https://github.com/advisories/GHSA-r2q3-hjc8-7x6q) | 2026-05-16 |

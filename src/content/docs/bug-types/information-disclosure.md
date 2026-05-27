@@ -1,15 +1,15 @@
 ---
 title: "Information Disclosure"
-description: "57 recently disclosed Information Disclosure advisories."
+description: "58 recently disclosed Information Disclosure advisories."
 sidebar:
-  order: 11
+  order: 13
   badge:
-    text: "57"
+    text: "58"
 ---
 
-**57** advisories classified as **Information Disclosure**, disclosed between **2026-05-16** and **2026-05-27**.
+**58** advisories classified as **Information Disclosure**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 1 · <span class="sev sev-high">high</span> 20 · <span class="sev sev-moderate">moderate</span> 30 · <span class="sev sev-low">low</span> 6
+Severity breakdown: <span class="sev sev-critical">critical</span> 1 · <span class="sev sev-high">high</span> 20 · <span class="sev sev-moderate">moderate</span> 31 · <span class="sev sev-low">low</span> 6
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -64,6 +64,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 1 · <span cl
 | <span class="sev sev-medium">medium</span> | There is an unauthorized access vulnerability in ZTE MU5250. Due to improper permission control... | — | [CVE-2026-44408](https://github.com/advisories/GHSA-cwrg-crx8-vv9w) | 2026-05-19 |
 | <span class="sev sev-medium">medium</span> | OpenTelemetry eBPF Instrumentation: Redis error text is exported in span status messages | go: go.opentelemetry.io/obi | [CVE-2026-45679](https://github.com/advisories/GHSA-8rrq-wcg8-cv5q) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was identified in h2oai h2o-3 up to 7402. Affected by this issue is the function... | — | [CVE-2026-8750](https://github.com/advisories/GHSA-2g37-rjvj-534q) | 2026-05-17 |
+| <span class="sev sev-medium">medium</span> | Permission control vulnerability in calls. Impact: Successful exploitation of this vulnerability... | — | [CVE-2026-41960](https://github.com/advisories/GHSA-xp9m-hqhq-462q) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | A weakness has been identified in SourceCodester CET Automated Grading System with AI Predictive... | — | [CVE-2026-9583](https://github.com/advisories/GHSA-3826-wfx9-8758) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | HCL BigFix Service Management (SM) is affected by a security misconfiguration due to a missing or... | — | [CVE-2025-31985](https://github.com/advisories/GHSA-9mgj-24rg-q4jp) | 2026-05-20 |
 | <span class="sev sev-low">low</span> | Strawberry GraphQL: Default GraphiQL may expose HTTP headers in URLs | pip: strawberry-graphql | [CVE-2026-45739](https://github.com/advisories/GHSA-x97m-qp5c-w9xj) | 2026-05-19 |

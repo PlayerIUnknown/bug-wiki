@@ -1,15 +1,15 @@
 ---
 title: "Injection (Other)"
-description: "74 recently disclosed Injection (Other) advisories."
+description: "75 recently disclosed Injection (Other) advisories."
 sidebar:
   order: 10
   badge:
-    text: "74"
+    text: "75"
 ---
 
-**74** advisories classified as **Injection (Other)**, disclosed between **2026-05-16** and **2026-05-27**.
+**75** advisories classified as **Injection (Other)**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span class="sev sev-high">high</span> 3 · <span class="sev sev-moderate">moderate</span> 34 · <span class="sev sev-low">low</span> 33
+Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span class="sev sev-high">high</span> 3 · <span class="sev sev-moderate">moderate</span> 35 · <span class="sev sev-low">low</span> 33
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -53,6 +53,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span cl
 | <span class="sev sev-medium">medium</span> | A flaw has been found in projectworlds hospital-management-system-in-php 1.0. Affected by this... | — | [CVE-2026-8785](https://github.com/advisories/GHSA-jhq7-r7p6-3g3j) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | A security flaw has been discovered in linlinjava litemall up to 1.8.0. This impacts the function... | — | [CVE-2026-8771](https://github.com/advisories/GHSA-cvwm-vwhp-22jx) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was determined in Oinone Pamirs up to 7.2.0. Affected by this issue is the... | — | [CVE-2026-8734](https://github.com/advisories/GHSA-5x3x-5qjx-cxrc) | 2026-05-17 |
+| <span class="sev sev-medium">medium</span> | Net::Statsd::Lite versions before 0.9.0 for Perl allowed metric injections.  The metric names... | — | [CVE-2026-46719](https://github.com/advisories/GHSA-2x39-j499-jv87) | 2026-05-16 |
 | <span class="sev sev-low">low</span> | A vulnerability was found in itsourcecode Courier Management System 1.0. The affected element is... | — | [CVE-2026-9607](https://github.com/advisories/GHSA-gq47-jjfp-q45r) | 2026-05-27 |
 | <span class="sev sev-low">low</span> | A weakness has been identified in ThingsBoard up to 4.3.1.1. Affected by this vulnerability is... | — | [CVE-2026-9568](https://github.com/advisories/GHSA-96jf-2v3w-hrrp) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A weakness has been identified in CodeAstro Leave Management System 1.0. The affected element is... | — | [CVE-2026-9542](https://github.com/advisories/GHSA-jmrp-7jjm-qhcc) | 2026-05-26 |

@@ -1,15 +1,15 @@
 ---
 title: "Code Injection"
-description: "29 recently disclosed Code Injection advisories."
+description: "34 recently disclosed Code Injection advisories."
 sidebar:
   order: 17
   badge:
-    text: "29"
+    text: "34"
 ---
 
-**29** advisories classified as **Code Injection**, disclosed between **2026-05-16** and **2026-05-27**.
+**34** advisories classified as **Code Injection**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 12 · <span class="sev sev-high">high</span> 14 · <span class="sev sev-moderate">moderate</span> 3
+Severity breakdown: <span class="sev sev-critical">critical</span> 13 · <span class="sev sev-high">high</span> 16 · <span class="sev sev-moderate">moderate</span> 5
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 12 · <span c
 | <span class="sev sev-critical">critical</span> | Formie: Pre-authenticated server-side template injection in Hidden fields | composer: verbb/formie | [CVE-2026-45697](https://github.com/advisories/GHSA-x7m9-mwc2-g6w2) | 2026-05-18 |
 | <span class="sev sev-critical">critical</span> | ACL Analytics versions 11.x through 13.0.0.579 contain an arbitrary code execution vulnerability... | — | [CVE-2018-25320](https://github.com/advisories/GHSA-r572-97xj-7hcj) | 2026-05-17 |
 | <span class="sev sev-critical">critical</span> | python jsonpickle 2.0.0 contains a remote code execution vulnerability that allows attackers to... | — | [CVE-2021-47952](https://github.com/advisories/GHSA-gv3j-fjgf-469v) | 2026-05-16 |
+| <span class="sev sev-critical">critical</span> | Crabbox: environment variable exposure vulnerability | go: github.com/openclaw/crabbox | [CVE-2026-8634](https://github.com/advisories/GHSA-fm77-94qm-4894) | 2026-05-14 |
 | <span class="sev sev-high">high</span> | The affiliate-toolkit plugin for WordPress is vulnerable to remote code execution in all versions... | — | [CVE-2026-6169](https://github.com/advisories/GHSA-h6jg-7g8r-wgqw) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | The WPCode - Insert Headers and Footers + Custom Code Snippets - WordPress Code Manager plugin... | — | [CVE-2026-8832](https://github.com/advisories/GHSA-54cw-c4v7-gx5m) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | IO::Compress versions before 2.220 for Perl can execute arbitrary code in File::GlobMapper via an... | — | [CVE-2026-48962](https://github.com/advisories/GHSA-q6wx-vhvq-x7h6) | 2026-05-27 |
@@ -39,6 +40,10 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 12 · <span c
 | <span class="sev sev-high">high</span> | An issue was discovered in ModelScope 1.25.0 allowing attackers to execute arbitrary code via... | — | [CVE-2025-51427](https://github.com/advisories/GHSA-fhhq-h4hg-549x) | 2026-05-19 |
 | <span class="sev sev-high">high</span> | Improper Control of Generation of Code ('Code Injection'), Improper Neutralization of Directives... | — | [CVE-2026-46586](https://github.com/advisories/GHSA-rqcv-xm6x-2p88) | 2026-05-19 |
 | <span class="sev sev-high">high</span> | A vulnerability in Command-Line Client in P4 Server prior to the 2025.2 Patch 2, identified as... | — | [CVE-2026-6902](https://github.com/advisories/GHSA-9fr9-58h7-gj3c) | 2026-05-18 |
+| <span class="sev sev-high">high</span> | Schlix CMS 2.2.6-6 contains a remote code execution vulnerability that allows authenticated... | — | [CVE-2021-47964](https://github.com/advisories/GHSA-r3mq-4wxp-p8vq) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Apache Flink: Remote code execution via SQL injection in code generation | maven: org.apache.flink:flink-table-planner_2.12 | [CVE-2026-35194](https://github.com/advisories/GHSA-2f54-v4hm-fx73) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | Insufficient Validation of Member Zone Data May Cause Catalog Zone Transfer to Fail | — | [CVE-2026-42396](https://github.com/advisories/GHSA-hm6h-mcgv-h2x8) | 2026-05-21 |
 | <span class="sev sev-medium">medium</span> | Improper Control of Generation of Code ('Code Injection') vulnerability in email services of... | — | [CVE-2026-35086](https://github.com/advisories/GHSA-5gfp-86vp-f9mf) | 2026-05-19 |
 | <span class="sev sev-medium">medium</span> | Budibase: CouchDB Reduce Injection via Unsanitized Calculation Parameter in V1 Views API | npm: @budibase/server | [CVE-2026-45719](https://github.com/advisories/GHSA-363w-hvwh-w7m6) | 2026-05-18 |
+| <span class="sev sev-medium">medium</span> | ORSEE (Online Recruitment System for Economic Experiments) 3.1.0 contains an authenticated Remote... | — | [CVE-2025-67031](https://github.com/advisories/GHSA-m7f5-wrrg-p669) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Oinone Pamirs 7.0.0 contains a code execution vulnerability via ScriptRunner. The method... | — | [CVE-2026-39052](https://github.com/advisories/GHSA-64vw-hq5r-5qmj) | 2026-05-15 |

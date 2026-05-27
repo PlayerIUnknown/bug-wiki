@@ -7,7 +7,7 @@ sidebar:
     text: "6"
 ---
 
-**6** advisories classified as **Template Injection**, disclosed between **2026-05-16** and **2026-05-27**.
+**6** advisories classified as **Template Injection**, disclosed between **2026-05-14** and **2026-05-27**.
 
 Severity breakdown: <span class="sev sev-critical">critical</span> 1 · <span class="sev sev-high">high</span> 1 · <span class="sev sev-moderate">moderate</span> 4
 

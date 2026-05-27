@@ -1,15 +1,15 @@
 ---
 title: "Path Traversal"
-description: "93 recently disclosed Path Traversal advisories."
+description: "101 recently disclosed Path Traversal advisories."
 sidebar:
   order: 7
   badge:
-    text: "93"
+    text: "101"
 ---
 
-**93** advisories classified as **Path Traversal**, disclosed between **2026-05-16** and **2026-05-27**.
+**101** advisories classified as **Path Traversal**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 19 · <span class="sev sev-high">high</span> 34 · <span class="sev sev-moderate">moderate</span> 29 · <span class="sev sev-low">low</span> 11
+Severity breakdown: <span class="sev sev-critical">critical</span> 21 · <span class="sev sev-high">high</span> 38 · <span class="sev sev-moderate">moderate</span> 31 · <span class="sev sev-low">low</span> 11
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -32,6 +32,8 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 19 · <span c
 | <span class="sev sev-critical">critical</span> | Terrascan v1.18.3 and prior are vulnerable to Server-Side Request Forgery (SSRF) via the... | — | [CVE-2026-47357](https://github.com/advisories/GHSA-p747-w96h-fwcj) | 2026-05-19 |
 | <span class="sev sev-critical">critical</span> | rok Python ProxyShare can be used as an SSRF proxy through absolute URL paths | pip: zrok | [CVE-2026-45568](https://github.com/advisories/GHSA-jh67-hwqw-m5r7) | 2026-05-19 |
 | <span class="sev sev-critical">critical</span> | Dify version 1.14.1 and prior contain a path traversal vulnerability that allows authenticated... | — | [CVE-2026-41948](https://github.com/advisories/GHSA-h666-98mq-949j) | 2026-05-18 |
+| <span class="sev sev-critical">critical</span> | Diagram's export module is vulnerable to Path Traversal in src attribute due to lack of HTML... | — | [CVE-2026-7182](https://github.com/advisories/GHSA-hr7c-pw36-w99g) | 2026-05-15 |
+| <span class="sev sev-critical">critical</span> | PDF Export Module used in DHTMLX's products Gantt and Scheduler is vulnerable to Path Traversal... | — | [CVE-2026-41552](https://github.com/advisories/GHSA-cj88-m5vv-89m3) | 2026-05-15 |
 | <span class="sev sev-high">high</span> | Mattermost Plugins versions &lt;=1.1.5 fail to sanitize filenames received from federated peers... | — | [CVE-2026-6957](https://github.com/advisories/GHSA-x7w4-j7hv-94wg) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | Taipy 4.1.1, fixed in commit 129fd40, contains a path traversal vulnerability in the... | — | [CVE-2026-48544](https://github.com/advisories/GHSA-28gh-q3gw-pvx8) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | Agent Zero before version 1.15 contains a path traversal vulnerability that allows... | — | [CVE-2026-47118](https://github.com/advisories/GHSA-8j45-8v5h-63vj) | 2026-05-27 |
@@ -66,6 +68,10 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 19 · <span c
 | <span class="sev sev-high">high</span> | WordPress Plugin Backup and Restore 1.0.3 contains an arbitrary file deletion vulnerability that... | — | [CVE-2021-47979](https://github.com/advisories/GHSA-jg68-hr29-3cm4) | 2026-05-16 |
 | <span class="sev sev-high">high</span> | WordPress Plugin Anti-Malware Security and Bruteforce Firewall 4.20.59 contains a directory... | — | [CVE-2021-47977](https://github.com/advisories/GHSA-2qf4-8g9v-6r55) | 2026-05-16 |
 | <span class="sev sev-high">high</span> | Home Assistant Community Store (HACS) 1.10.0 contains a path traversal vulnerability that allows... | — | [CVE-2021-47942](https://github.com/advisories/GHSA-cqg8-v99m-gv9m) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | SimpleSAMLphp casserver FileSystemTicketStore path traversal allows out-of-ticket-directory read/unserialize and conditional deletion | composer: simplesamlphp/simplesamlphp-module-casserver | [CVE-2026-46491](https://github.com/advisories/GHSA-jrrg-99xh-5j2q) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Pipecat: Path Traversal in Pipecat Runner `/files` Endpoint — Arbitrary File Read via `%2F`-Encoded Separator | pip: pipecat-ai | [CVE-2026-44716](https://github.com/advisories/GHSA-3363-2ph6-35wh) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | @joplin/onenote-converter: Path traversal in OneNote importer allows overwriting arbitrary files | npm: @joplin/onenote-converter | [CVE-2026-22810](https://github.com/advisories/GHSA-gcmj-c9gg-9vh6) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | The Quick Playground plugin for WordPress is vulnerable to Path Traversal in versions up to and... | — | [CVE-2026-6403](https://github.com/advisories/GHSA-5vxp-83xg-5c9f) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | IBM Aspera High-Speed Transfer Endpoint 3.7.4 through 4.4.7 Fix Pack 1 and IBM Aspera High-Speed... | — | [CVE-2026-9035](https://github.com/advisories/GHSA-2qr9-h6wh-7p92) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | The Xpro Elementor Addons - Pro plugin for WordPress is vulnerable to Arbitrary File Reading in... | — | [CVE-2025-0898](https://github.com/advisories/GHSA-gcxw-mc4c-r5h7) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | When the director sends a long-running request (e.g. compile_package), the agent's reply JSON is... | — | [CVE-2026-41009](https://github.com/advisories/GHSA-gq7j-4834-ccgp) | 2026-05-27 |
@@ -95,6 +101,8 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 19 · <span c
 | <span class="sev sev-medium">medium</span> | A flaw has been found in fishaudio Bert-VITS2 up to 8f7fbd8c4770965225d258db548da27dc8dd934c. The... | — | [CVE-2026-8755](https://github.com/advisories/GHSA-6w22-457x-2p92) | 2026-05-17 |
 | <span class="sev sev-medium">medium</span> | A vulnerability has been found in fishaudio Bert-VITS2 up to... | — | [CVE-2026-8756](https://github.com/advisories/GHSA-g26q-578c-pc62) | 2026-05-17 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was found in adenhq hive up to 0.11.0. This affects the function... | — | [CVE-2026-8757](https://github.com/advisories/GHSA-cpvr-wrmg-c3qm) | 2026-05-17 |
+| <span class="sev sev-medium">medium</span> | phpMyFAQ: Path traversal in Client::deleteClientFolder enables arbitrary directory deletion by non-super-admin admins | composer: phpMyFAQ/phpMyFAQ | [CVE-2026-45008](https://github.com/advisories/GHSA-rmqr-h98c-qg2m) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Microsoft APM: Windows absolute-path tar member overwrite during legacy-bundle probing in `apm install` | pip: apm-cli | [CVE-2026-46383](https://github.com/advisories/GHSA-mq5j-pw29-jcv3) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | Improper limitation of a pathname to a restricted directory ('Path Traversal') vulnerability in... | — | [CVE-2024-47267](https://github.com/advisories/GHSA-xgcm-wj22-xmcf) | 2026-05-27 |
 | <span class="sev sev-low">low</span> | A vulnerability has been found in c-rick jimeng-mcp 1.10.0. Affected by this vulnerability is the... | — | [CVE-2026-9473](https://github.com/advisories/GHSA-rf4q-8q48-538j) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A flaw has been found in dazeb markdown-downloader up to 3d4394b34b6c99d81af817623af55e3384df5a6a... | — | [CVE-2026-9472](https://github.com/advisories/GHSA-2wcg-qvrr-vf6j) | 2026-05-26 |

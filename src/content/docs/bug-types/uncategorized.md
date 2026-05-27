@@ -1,15 +1,15 @@
 ---
 title: "Uncategorized"
-description: "348 recently disclosed Uncategorized advisories."
+description: "357 recently disclosed Uncategorized advisories."
 sidebar:
-  order: 1
+  order: 2
   badge:
-    text: "348"
+    text: "357"
 ---
 
-**348** advisories classified as **Uncategorized**, disclosed between **2026-05-16** and **2026-05-27**.
+**357** advisories classified as **Uncategorized**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span class="sev sev-high">high</span> 4 · <span class="sev sev-moderate">moderate</span> 16
+Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span class="sev sev-high">high</span> 5 · <span class="sev sev-moderate">moderate</span> 23 · <span class="sev sev-low">low</span> 1
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span cl
 | <span class="sev sev-high">high</span> | A broken access control issue has been identified in the Talend Administration Center, that... | — | [CVE-2026-9057](https://github.com/advisories/GHSA-vg5m-3g3f-898p) | 2026-05-20 |
 | <span class="sev sev-high">high</span> | An improper authentication vulnerability was discovered in the Motorola Factory Test component ... | — | [CVE-2026-5804](https://github.com/advisories/GHSA-5g7p-w325-jqc4) | 2026-05-19 |
 | <span class="sev sev-high">high</span> | The Fortis for WooCommerce WordPress plugin before 1.3.1 may leak sensitive API keys to... | — | [CVE-2025-15609](https://github.com/advisories/GHSA-4vhv-3qc3-cx8p) | 2026-05-19 |
+| <span class="sev sev-high">high</span> | In the Linux kernel, the following vulnerability has been resolved:  ksmbd: validate inherited... | — | [CVE-2026-43490](https://github.com/advisories/GHSA-9hm7-v4rj-6wqj) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | IBM App Connect Enterprise 13.0.1.0 through 13.0.7.0 stores potentially sensitive information in... | — | [CVE-2026-5515](https://github.com/advisories/GHSA-j8w4-g6qh-7pq3) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | IBM WebSphere Application Server - Liberty 22.0.0.11 through 26.0.0.5 IBM WebSphere Application... | — | [CVE-2026-5516](https://github.com/advisories/GHSA-gccj-9cv3-fp5p) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | An insecure password scheme refers to vulnerabilities arising from improper selection of... | — | [CVE-2026-49000](https://github.com/advisories/GHSA-grx5-r275-m4vr) | 2026-05-27 |
@@ -36,6 +37,14 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span cl
 | <span class="sev sev-medium">medium</span> | A stored cross-site scripting vulnerability has been found in the Talend Administration Center.... | — | [CVE-2026-9056](https://github.com/advisories/GHSA-j786-w88h-3h53) | 2026-05-20 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was detected in Sanluan PublicCMS 5.202506.d. The affected element is the... | — | [CVE-2026-8739](https://github.com/advisories/GHSA-2352-54f8-q7h5) | 2026-05-17 |
 | <span class="sev sev-medium">medium</span> | A security vulnerability has been detected in Sanluan PublicCMS 5.202506.d. Impacted is the... | — | [CVE-2026-8738](https://github.com/advisories/GHSA-9g77-xx5j-qgfr) | 2026-05-17 |
+| <span class="sev sev-medium">medium</span> | Permission control vulnerability in the smart sensing service. Impact: Successful exploitation of... | — | [CVE-2026-41966](https://github.com/advisories/GHSA-j276-f994-hf7m) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Permission control vulnerability in the security control module. Impact: Successful exploitation... | — | [CVE-2026-41971](https://github.com/advisories/GHSA-qh29-mq6c-xg5v) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Permission control vulnerability in contacts. Impact: Successful exploitation of this... | — | [CVE-2026-41961](https://github.com/advisories/GHSA-9694-5xfg-m7vr) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Permission control vulnerability in the manufacturability design module. Impact: Successful... | — | [CVE-2026-41967](https://github.com/advisories/GHSA-mmcj-637g-3xw4) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Use-After-Free (UAF) vulnerability in the web. Impact: Successful exploitation of this... | — | [CVE-2026-41965](https://github.com/advisories/GHSA-rmrw-m86p-jc3w) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Permission control vulnerability in the manufacturability design module. Impact: Successful... | — | [CVE-2026-41968](https://github.com/advisories/GHSA-h8pp-98px-h583) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Permission control vulnerability in the projection module. Impact: Successful exploitation of... | — | [CVE-2026-41969](https://github.com/advisories/GHSA-7385-cj32-3rfx) | 2026-05-15 |
+| <span class="sev sev-low">low</span> | Permission control vulnerability in the app management and control module. Impact: Successful... | — | [CVE-2026-41962](https://github.com/advisories/GHSA-r3m7-p557-4m6j) | 2026-05-15 |
 | <span class="sev sev-unknown">unknown</span> | Insecure Permissions vulnerability in kvf-admin v1.0.0 allows a remote attacker to escalate... | — | [CVE-2026-38807](https://github.com/advisories/GHSA-27hf-5x7w-h2g3) | 2026-05-27 |
 | <span class="sev sev-unknown">unknown</span> | SQL Injection vulnerability in uzy-ssm-mall v1.1.0 allows a remote attacker to obtain sensitive... | — | [CVE-2026-38808](https://github.com/advisories/GHSA-47hh-q443-4357) | 2026-05-27 |
 | <span class="sev sev-unknown">unknown</span> | Command injection in Raynet rvia 12.6.4392.49-amd64.deb allows adversaries to execute commands... | — | [CVE-2025-69600](https://github.com/advisories/GHSA-f3f3-r56h-c5r4) | 2026-05-27 |

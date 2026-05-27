@@ -1,15 +1,15 @@
 ---
 title: "Server-Side Request Forgery (SSRF)"
-description: "42 recently disclosed Server-Side Request Forgery (SSRF) advisories."
+description: "45 recently disclosed Server-Side Request Forgery (SSRF) advisories."
 sidebar:
   order: 16
   badge:
-    text: "42"
+    text: "45"
 ---
 
-**42** advisories classified as **Server-Side Request Forgery (SSRF)**, disclosed between **2026-05-16** and **2026-05-27**.
+**45** advisories classified as **Server-Side Request Forgery (SSRF)**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span class="sev sev-high">high</span> 13 · <span class="sev sev-moderate">moderate</span> 20 · <span class="sev sev-low">low</span> 6
+Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span class="sev sev-high">high</span> 15 · <span class="sev sev-moderate">moderate</span> 21 · <span class="sev sev-low">low</span> 6
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,8 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span cl
 | <span class="sev sev-high">high</span> | Server-Side Request Forgery (SSRF) vulnerability in Apache OFBiz via Content component operations... | — | [CVE-2026-29226](https://github.com/advisories/GHSA-ppv4-wf78-868j) | 2026-05-19 |
 | <span class="sev sev-high">high</span> | Dozzle: Pre-auth SSRF with response-body reflection via POST /api/notifications/test-webhook (default no-auth deploy) | go: github.com/amir20/dozzle | [CVE-2026-45298](https://github.com/advisories/GHSA-3v9w-6365-9w54) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | Spring AI MCP Security: Unvalidated URL Fetching (SSRF) | maven: org.springaicommunity:mcp-client-security | [CVE-2026-45609](https://github.com/advisories/GHSA-qjp4-4jvr-xqg3) | 2026-05-18 |
+| <span class="sev sev-high">high</span> | Budibase: SSRF Bypass via HTTP Redirect in REST Datasource Integration | npm: @budibase/server | [CVE-2026-45715](https://github.com/advisories/GHSA-fgqv-jh4g-pvg2) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Budibase: SSRF in AI Extract File Automation Step via Missing IP Blacklist Validation | npm: @budibase/server | [CVE-2026-45548](https://github.com/advisories/GHSA-rpj4-7x2v-wjrf) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | Jenkins LDAP Plugin 807.v7d7de30930cf and earlier follows LDAP referrals. | — | [CVE-2026-48916](https://github.com/advisories/GHSA-fmjp-mw89-c6h6) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | Jenkins Active Directory Plugin 2.41 and earlier follows LDAP referrals by default. | — | [CVE-2026-48918](https://github.com/advisories/GHSA-wrhr-54p6-q97f) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | IBM webMethods Integration (on prem) -Integration Server 10.15 through IS_10.15_Core_Fix2611.1 to... | — | [CVE-2025-14290](https://github.com/advisories/GHSA-7v43-w3v8-wwv7) | 2026-05-26 |
@@ -49,6 +51,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 3 · <span cl
 | <span class="sev sev-medium">medium</span> | Statamic CMS: Server-Side Request Forgery via Glide | composer: statamic/cms | [CVE-2026-45660](https://github.com/advisories/GHSA-pf9c-ch8r-2958) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was found in vercel ai up to 3.0.97. The affected element is the function... | — | [CVE-2026-8768](https://github.com/advisories/GHSA-8rqj-9gxc-63cr) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | A weakness has been identified in CoreWorxLab CAAL up to 1.6.0. The affected element is an... | — | [CVE-2026-8725](https://github.com/advisories/GHSA-988g-78qr-2cpm) | 2026-05-17 |
+| <span class="sev sev-medium">medium</span> | CouchCMS 2.2.1 contains a server-side request forgery vulnerability that allows authenticated... | — | [CVE-2021-47958](https://github.com/advisories/GHSA-c329-4cx6-v738) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | A vulnerability has been found in YunaiV yudao-cloud 2026.03. This affects the function... | — | [CVE-2026-9464](https://github.com/advisories/GHSA-mrqr-qxqw-9753) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A security flaw has been discovered in calcom cal.diy up to 4.9.4. The affected element is the... | — | [CVE-2026-9304](https://github.com/advisories/GHSA-6c7x-v3mr-g29x) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | In Concrete CMS 9.5.0 and below, the RSS Displayer block accepts a feed URL from any page editor... | — | [CVE-2026-7890](https://github.com/advisories/GHSA-gjwq-9v8p-47w7) | 2026-05-22 |

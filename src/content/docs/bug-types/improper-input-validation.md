@@ -1,15 +1,15 @@
 ---
 title: "Improper Input Validation"
-description: "45 recently disclosed Improper Input Validation advisories."
+description: "50 recently disclosed Improper Input Validation advisories."
 sidebar:
   order: 15
   badge:
-    text: "45"
+    text: "50"
 ---
 
-**45** advisories classified as **Improper Input Validation**, disclosed between **2026-05-16** and **2026-05-27**.
+**50** advisories classified as **Improper Input Validation**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 6 · <span class="sev sev-high">high</span> 17 · <span class="sev sev-moderate">moderate</span> 18 · <span class="sev sev-low">low</span> 4
+Severity breakdown: <span class="sev sev-critical">critical</span> 6 · <span class="sev sev-high">high</span> 19 · <span class="sev sev-moderate">moderate</span> 18 · <span class="sev sev-low">low</span> 7
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -36,6 +36,8 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 6 · <span cl
 | <span class="sev sev-high">high</span> | Microsoft Edge (Chromium-based) Remote Code Execution Vulnerability | — | [CVE-2026-45495](https://github.com/advisories/GHSA-52mp-27cf-fhvh) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | OpenTelemetry eBPF Instrumentation: Postgres BIND parsing can panic on malformed payloads | go: go.opentelemetry.io/obi | [CVE-2026-45678](https://github.com/advisories/GHSA-pgvv-q3wf-mm9m) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | Caddy: Unsafe Unicode Handling in FastCGI splitPos Allows Execution of Non-PHP Files | go: github.com/caddyserver/caddy/v2 | [CVE-2026-45135](https://github.com/advisories/GHSA-m675-2p33-xv9g) | 2026-05-18 |
+| <span class="sev sev-high">high</span> | FrankenPHP: Unsafe Unicode Handling in CGI Path Splitting Allows Execution of Non-PHP Files | go: github.com/dunglas/frankenphp | [CVE-2026-45062](https://github.com/advisories/GHSA-3g8v-8r37-cgjm) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Improper input validation within the AMD Platform Management Framework (PMF) could allow an... | — | [CVE-2025-29936](https://github.com/advisories/GHSA-7vj2-xcgm-4r5f) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | IBM OPENBMC FW1110.00 through FW1110.11 is vulnerable to denial of service attacks by... | — | [CVE-2026-7254](https://github.com/advisories/GHSA-rcmv-jxxq-ggjw) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | A flaw was found in Keycloak. An authenticated user with low privileges can exploit this... | — | [CVE-2026-9704](https://github.com/advisories/GHSA-rr5q-3xwr-f323) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | IBM Cloud APM, Base Private 8.1.4 and IBM Cloud APM, Advanced Private 8.1.4 IBM Db2 for Linux,... | — | [CVE-2026-3676](https://github.com/advisories/GHSA-p4qj-fgm6-87w7) | 2026-05-27 |
@@ -58,3 +60,6 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 6 · <span cl
 | <span class="sev sev-low">low</span> | A flaw has been found in changmingxie tcc-transaction up to 2.1.0. This issue affects the... | — | [CVE-2026-9497](https://github.com/advisories/GHSA-4r4v-3jc5-hrg9) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | in OpenHarmony v6.0 and prior versions allow a local attacker cause DOS. | — | [CVE-2026-28751](https://github.com/advisories/GHSA-7gq8-55gr-wpmv) | 2026-05-19 |
 | <span class="sev sev-low">low</span> | A vulnerability was identified in Oinone Pamirs up to 7.2.0. This affects the function JsonUtils... | — | [CVE-2026-8735](https://github.com/advisories/GHSA-hwp7-hcx2-p9r2) | 2026-05-17 |
+| <span class="sev sev-low">low</span> | Insufficient parameter sanitization in TEE SOC Driver could allow an attacker to issue a... | — | [CVE-2025-66660](https://github.com/advisories/GHSA-jfvc-65m7-7mhv) | 2026-05-15 |
+| <span class="sev sev-low">low</span> | Insufficient parameter sanitization in TEE SOC Driver could allow an attacker to issue a... | — | [CVE-2026-0428](https://github.com/advisories/GHSA-ccr7-r78x-7jpq) | 2026-05-15 |
+| <span class="sev sev-low">low</span> | Insufficient validation of untrusted input in Skia in Google Chrome prior to 148.0.7778.168... | — | [CVE-2026-8579](https://github.com/advisories/GHSA-9h3r-77j2-mgh9) | 2026-05-14 |

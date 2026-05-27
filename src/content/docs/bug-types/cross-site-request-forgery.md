@@ -1,15 +1,15 @@
 ---
 title: "Cross-Site Request Forgery (CSRF)"
-description: "74 recently disclosed Cross-Site Request Forgery (CSRF) advisories."
+description: "76 recently disclosed Cross-Site Request Forgery (CSRF) advisories."
 sidebar:
   order: 9
   badge:
-    text: "74"
+    text: "76"
 ---
 
-**74** advisories classified as **Cross-Site Request Forgery (CSRF)**, disclosed between **2026-05-16** and **2026-05-27**.
+**76** advisories classified as **Cross-Site Request Forgery (CSRF)**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-high">high</span> 11 · <span class="sev sev-moderate">moderate</span> 45 · <span class="sev sev-low">low</span> 18
+Severity breakdown: <span class="sev sev-high">high</span> 12 · <span class="sev sev-moderate">moderate</span> 46 · <span class="sev sev-low">low</span> 18
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Severity breakdown: <span class="sev sev-high">high</span> 11 · <span class="se
 | <span class="sev sev-high">high</span> | In ScadaBR version 1.2.0, a CSRF vulnerability could allow an attacker to trigger any... | — | [CVE-2026-8604](https://github.com/advisories/GHSA-p7j8-3xc2-rm45) | 2026-05-19 |
 | <span class="sev sev-high">high</span> | dynoxide: DNS rebinding and cross-origin CSRF via MCP HTTP transport | rust: dynoxide-rs | [GHSA-fvh2-gm75-j4j7](https://github.com/advisories/GHSA-fvh2-gm75-j4j7) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | TextPattern CMS 4.9.0-dev contains a remote code execution vulnerability that allows... | — | [CVE-2021-47976](https://github.com/advisories/GHSA-77f2-mm55-xvp4) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | Cross-site request forgery vulnerability exists in Musetheque V4 Information Disclosure for... | — | [CVE-2026-28761](https://github.com/advisories/GHSA-626v-69jf-vxq8) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | A cross-site request forgery (CSRF) vulnerability in Jenkins Multijob Plugin 662.vd2e0001f6b_b_d... | — | [CVE-2026-9674](https://github.com/advisories/GHSA-hj3h-r49w-34wh) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | A cross-site request forgery (CSRF) vulnerability in Jenkins GitHub Integration Plugin 0.7.3 and... | — | [CVE-2026-48925](https://github.com/advisories/GHSA-rf8w-7c3g-7h3g) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | The MetaMagic SEO Plugin plugin for WordPress is vulnerable to Cross-Site Request Forgery in all... | — | [CVE-2026-8942](https://github.com/advisories/GHSA-w9w5-x24x-qc8j) | 2026-05-27 |
@@ -69,6 +70,7 @@ Severity breakdown: <span class="sev sev-high">high</span> 11 · <span class="se
 | <span class="sev sev-medium">medium</span> | Joomla! Component Js Jobs 1.2.0 contains a cross-site request forgery vulnerability that allows... | — | [CVE-2018-25327](https://github.com/advisories/GHSA-mpvw-h4vq-pmfx) | 2026-05-17 |
 | <span class="sev sev-medium">medium</span> | TP-Link TL-WR720N wireless router contains a cross-site request forgery vulnerability that allows... | — | [CVE-2018-25321](https://github.com/advisories/GHSA-xcjj-554g-7m97) | 2026-05-17 |
 | <span class="sev sev-medium">medium</span> | bloofoxCMS 0.5.2.1 contains a cross-site request forgery vulnerability that allows attackers to... | — | [CVE-2020-37241](https://github.com/advisories/GHSA-gx8m-hc2r-m9f9) | 2026-05-16 |
+| <span class="sev sev-medium">medium</span> | The Notify Odoo plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions... | — | [CVE-2026-8425](https://github.com/advisories/GHSA-3f5m-qf4w-pxwc) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | A security flaw has been discovered in SourceCodester CET Automated Grading System with AI... | — | [CVE-2026-9582](https://github.com/advisories/GHSA-5m37-p93x-2rf8) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A security flaw has been discovered in SourceCodester Student Grades Management System 1.0. This... | — | [CVE-2026-9486](https://github.com/advisories/GHSA-6r8r-5rq8-v6fv) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A vulnerability was identified in calcom cal.diy up to 4.9.4. Impacted is an unknown function.... | — | [CVE-2026-9303](https://github.com/advisories/GHSA-m2vm-mcmh-jrc7) | 2026-05-26 |

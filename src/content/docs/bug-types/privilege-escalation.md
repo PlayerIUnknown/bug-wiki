@@ -1,15 +1,15 @@
 ---
 title: "Privilege Escalation"
-description: "52 recently disclosed Privilege Escalation advisories."
+description: "54 recently disclosed Privilege Escalation advisories."
 sidebar:
   order: 14
   badge:
-    text: "52"
+    text: "54"
 ---
 
-**52** advisories classified as **Privilege Escalation**, disclosed between **2026-05-16** and **2026-05-27**.
+**54** advisories classified as **Privilege Escalation**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 6 · <span class="sev sev-high">high</span> 21 · <span class="sev sev-moderate">moderate</span> 14 · <span class="sev sev-low">low</span> 11
+Severity breakdown: <span class="sev sev-critical">critical</span> 6 · <span class="sev sev-high">high</span> 22 · <span class="sev sev-moderate">moderate</span> 15 · <span class="sev sev-low">low</span> 11
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 6 · <span cl
 | <span class="sev sev-high">high</span> | Thermo Fisher Scientific Torrent Suite Dx through 5.14.2 has a privilege escalation vulnerability... | — | [CVE-2026-41085](https://github.com/advisories/GHSA-f4gf-fpmw-hx46) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | Budibase: Builder-to-Admin Privilege Escalation via onboardUsers Endpoint Without SMTP Configuration | npm: @budibase/worker | [CVE-2026-45716](https://github.com/advisories/GHSA-c54j-xp92-wh28) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | The AI Engine – The Chatbot, AI Framework &amp; MCP for WordPress plugin for WordPress is vulnerable... | — | [CVE-2026-8719](https://github.com/advisories/GHSA-39f2-3f7m-6r66) | 2026-05-17 |
+| <span class="sev sev-high">high</span> | The Frontend Admin by DynamiApps plugin for WordPress is vulnerable to Privilege Escalation in... | — | [CVE-2026-6228](https://github.com/advisories/GHSA-g3qj-jqcf-jg78) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | Jenkins Job Import Plugin 143.v044a_2e819b_27 and earlier does not perform a permission check in... | — | [CVE-2026-48926](https://github.com/advisories/GHSA-p8jh-4p5p-2rfp) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | Jenkins AppSpider Plugin 1.0.17 and earlier does not perform a permission check in a method... | — | [CVE-2026-48923](https://github.com/advisories/GHSA-9wm7-8qf3-9v98) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was determined in JeecgBoot up to 3.9.1. The affected element is the function... | — | [CVE-2026-9580](https://github.com/advisories/GHSA-v77q-xxpr-rx9g) | 2026-05-26 |
@@ -54,6 +55,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 6 · <span cl
 | <span class="sev sev-medium">medium</span> | Privilege escalation in the DOM: Workers component. This vulnerability was fixed in Firefox 151... | — | [CVE-2026-8955](https://github.com/advisories/GHSA-47hh-w7m9-q45x) | 2026-05-19 |
 | <span class="sev sev-medium">medium</span> | Privilege escalation in the Application Update component. This vulnerability was fixed in Firefox... | — | [CVE-2026-8952](https://github.com/advisories/GHSA-hrqc-vwff-62mj) | 2026-05-19 |
 | <span class="sev sev-medium">medium</span> | A weakness has been identified in h2oai h2o-3 up to 7402. This vulnerability affects the function... | — | [CVE-2026-8752](https://github.com/advisories/GHSA-cq43-78ch-3f5q) | 2026-05-17 |
+| <span class="sev sev-medium">medium</span> | In the Linux kernel, the following vulnerability has been resolved:  ptrace: slightly saner ... | — | [CVE-2026-46333](https://github.com/advisories/GHSA-pm8f-4p6p-6x53) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | A vulnerability was detected in JeecgBoot up to 3.9.1. This vulnerability affects unknown code of... | — | [CVE-2026-9604](https://github.com/advisories/GHSA-32f8-xfvp-9m45) | 2026-05-27 |
 | <span class="sev sev-low">low</span> | A vulnerability was identified in JeecgBoot up to 3.9.1. The impacted element is an unknown... | — | [CVE-2026-9581](https://github.com/advisories/GHSA-27f4-gxm8-q49q) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A vulnerability was found in JeecgBoot up to 3.9.1. Impacted is the function user.getUsername of... | — | [CVE-2026-9579](https://github.com/advisories/GHSA-q7x2-2w32-gxv3) | 2026-05-26 |

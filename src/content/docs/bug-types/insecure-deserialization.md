@@ -1,15 +1,15 @@
 ---
 title: "Insecure Deserialization"
-description: "22 recently disclosed Insecure Deserialization advisories."
+description: "23 recently disclosed Insecure Deserialization advisories."
 sidebar:
   order: 20
   badge:
-    text: "22"
+    text: "23"
 ---
 
-**22** advisories classified as **Insecure Deserialization**, disclosed between **2026-05-16** and **2026-05-27**.
+**23** advisories classified as **Insecure Deserialization**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 9 · <span class="sev sev-high">high</span> 10 · <span class="sev sev-moderate">moderate</span> 3
+Severity breakdown: <span class="sev sev-critical">critical</span> 9 · <span class="sev sev-high">high</span> 10 · <span class="sev sev-moderate">moderate</span> 4
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -35,3 +35,4 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 9 · <span cl
 | <span class="sev sev-medium">medium</span> | Jenkins Active Directory Plugin 2.41 and earlier deserializes data from LDAP referrals without... | — | [CVE-2026-48919](https://github.com/advisories/GHSA-p2gw-f3rv-82mw) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | Jenkins LDAP Plugin 807.v7d7de30930cf and earlier deserializes data from LDAP referrals without... | — | [CVE-2026-48917](https://github.com/advisories/GHSA-x9v8-p946-5pwc) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | NVIDIA TRT-LLM for any platform contains a deserialization vulnerability   and unsafe serialized... | — | [CVE-2026-24142](https://github.com/advisories/GHSA-xcw5-rrcj-8hx5) | 2026-05-20 |
+| <span class="sev sev-medium">medium</span> | WWW::Mechanize::Cached versions before 2.00 for Perl deserialize cached HTTP responses from a... | — | [CVE-2026-8612](https://github.com/advisories/GHSA-38r9-g25v-vcvr) | 2026-05-15 |

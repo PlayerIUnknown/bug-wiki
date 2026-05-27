@@ -7,7 +7,7 @@ sidebar:
     text: "5"
 ---
 
-**5** advisories classified as **Regular Expression DoS (ReDoS)**, disclosed between **2026-05-16** and **2026-05-27**.
+**5** advisories classified as **Regular Expression DoS (ReDoS)**, disclosed between **2026-05-14** and **2026-05-27**.
 
 Severity breakdown: <span class="sev sev-high">high</span> 4 · <span class="sev sev-moderate">moderate</span> 1
 

@@ -7,7 +7,7 @@ sidebar:
     text: "1"
 ---
 
-**1** advisories classified as **HTTP Request Smuggling**, disclosed between **2026-05-16** and **2026-05-27**.
+**1** advisories classified as **HTTP Request Smuggling**, disclosed between **2026-05-14** and **2026-05-27**.
 
 Severity breakdown: <span class="sev sev-high">high</span> 1
 

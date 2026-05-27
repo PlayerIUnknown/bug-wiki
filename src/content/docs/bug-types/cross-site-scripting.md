@@ -1,15 +1,15 @@
 ---
 title: "Cross-Site Scripting (XSS)"
-description: "218 recently disclosed Cross-Site Scripting (XSS) advisories."
+description: "235 recently disclosed Cross-Site Scripting (XSS) advisories."
 sidebar:
   order: 3
   badge:
-    text: "218"
+    text: "235"
 ---
 
-**218** advisories classified as **Cross-Site Scripting (XSS)**, disclosed between **2026-05-16** and **2026-05-27**.
+**235** advisories classified as **Cross-Site Scripting (XSS)**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-high">high</span> 35 · <span class="sev sev-moderate">moderate</span> 157 · <span class="sev sev-low">low</span> 26
+Severity breakdown: <span class="sev sev-high">high</span> 37 · <span class="sev sev-moderate">moderate</span> 171 · <span class="sev sev-low">low</span> 27
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -48,6 +48,8 @@ Severity breakdown: <span class="sev sev-high">high</span> 35 · <span class="se
 | <span class="sev sev-high">high</span> | The Ajax Load More  WordPress plugin before 7.8.4 does not sanitise and escape a parameter before... | — | [CVE-2026-6495](https://github.com/advisories/GHSA-35c5-rhm2-6w7w) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | The Autoptimize WordPress plugin before 3.1.15, Clearfy Cache  WordPress plugin before 2.4.2,... | — | [CVE-2026-3220](https://github.com/advisories/GHSA-3jpv-pgxw-p274) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | Supsystic Digital Publications 1.6.9 contains a path traversal vulnerability in the Folder input... | — | [CVE-2020-37245](https://github.com/advisories/GHSA-jqgv-r8cx-777f) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | phpMyFAQ: Stored XSS via Utils::parseUrl() in comment rendering | composer: phpMyFAQ/phpMyFAQ | [CVE-2026-46367](https://github.com/advisories/GHSA-w42g-jj8w-fj77) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | NukeViet CMS: Stored Cross-Site Scripting (XSS) via insufficient server-side input sanitization in Request class | composer: nukeviet/nukeviet | [CVE-2026-41147](https://github.com/advisories/GHSA-64rr-pp78-62ww) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | Jenkins buildgraph-view Plugin 1.8 and earlier does not escape the build URL, resulting in a... | — | [CVE-2026-48927](https://github.com/advisories/GHSA-43ph-42gv-7965) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | Webmin before 2.640 allows mailboxes/detach.cgi XSS via an SVG document attachment that is viewed... | — | [CVE-2026-49102](https://github.com/advisories/GHSA-2rpj-3356-c2rw) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')... | — | [CVE-2026-49044](https://github.com/advisories/GHSA-jvxm-pqmv-6427) | 2026-05-27 |
@@ -205,6 +207,20 @@ Severity breakdown: <span class="sev sev-high">high</span> 35 · <span class="se
 | <span class="sev sev-medium">medium</span> | NewsLister contains an authenticated persistent cross-site scripting vulnerability that allows... | — | [CVE-2020-37236](https://github.com/advisories/GHSA-f676-p4p6-2rfh) | 2026-05-16 |
 | <span class="sev sev-medium">medium</span> | CMS Made Simple 2.2.15 contains a stored cross-site scripting vulnerability that allows... | — | [CVE-2020-37238](https://github.com/advisories/GHSA-r549-hx7w-7xr9) | 2026-05-16 |
 | <span class="sev sev-medium">medium</span> | WordPress Theme Wibar 1.1.8 contains a stored cross-site scripting vulnerability in the Brand... | — | [CVE-2020-37235](https://github.com/advisories/GHSA-rmj7-v74w-93jr) | 2026-05-16 |
+| <span class="sev sev-medium">medium</span> | WordPress Plugin Buddypress 6.2.0 contains a persistent cross-site scripting vulnerability that... | — | [CVE-2020-37233](https://github.com/advisories/GHSA-98w5-3cm8-qr32) | 2026-05-16 |
+| <span class="sev sev-medium">medium</span> | phpMyFAQ before 4.1.2 contains a stored cross-site scripting vulnerability in search.twig where... | — | [CVE-2026-46361](https://github.com/advisories/GHSA-478m-mrw4-qf2w) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | phpMyFAQ: SVG Sanitizer Entity Decoding Depth Limit Bypass Leading to Stored XSS | composer: phpMyFAQ/phpMyFAQ | [CVE-2026-46360](https://github.com/advisories/GHSA-wj3q-vw2v-3rj3) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | phpMyFAQ: Stored XSS in FAQ Question/Answer via Encode-Decode Bypass of removeAttributes() Sanitization | composer: phpMyFAQ/phpMyFAQ | [CVE-2026-46363](https://github.com/advisories/GHSA-h36g-93qx-rxgr) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Anote 1.0 contains a persistent cross-site scripting vulnerability that allows attackers to... | — | [CVE-2021-47963](https://github.com/advisories/GHSA-m43r-r9f5-m97p) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Podcast Generator 3.1 contains a persistent cross-site scripting vulnerability that allows... | — | [CVE-2021-47968](https://github.com/advisories/GHSA-7rjr-6xrm-45m8) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | PHP Timeclock 1.04 contains multiple cross-site scripting vulnerabilities that allow... | — | [CVE-2021-47967](https://github.com/advisories/GHSA-9cv2-qjw6-qv9j) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Savsoft Quiz 5.0 contains a persistent cross-site scripting vulnerability in the user account... | — | [CVE-2021-47962](https://github.com/advisories/GHSA-234g-j3mr-6rvx) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | AVideo: stored XSS via unescaped stream key in modeYoutubeLive.php class attribute | composer: WWBN/AVideo | [CVE-2026-45580](https://github.com/advisories/GHSA-m5j4-7r85-2cj2) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Cockpit CMS: Stored cross-site scripting vulnerability in the Set field type's Display template option | composer: cockpit-hq/cockpit | [CVE-2026-23695](https://github.com/advisories/GHSA-ch4j-vcf5-58x5) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Weblate: Stored HTML injection in editor search preview | pip: weblate | [CVE-2026-45106](https://github.com/advisories/GHSA-6wxc-8mgq-w26m) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | The Advanced Custom Fields: Font Awesome plugin for WordPress is vulnerable to Stored Cross-Site... | — | [CVE-2026-6415](https://github.com/advisories/GHSA-59fm-cmjw-gc79) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | The The7 theme for WordPress is vulnerable to Stored Cross-Site Scripting via the ... | — | [CVE-2026-6646](https://github.com/advisories/GHSA-gf5v-5j65-7wpq) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Cross-site scripting vulnerability exists in Musetheque V4 Information Disclosure for IPKNOWLEDGE... | — | [CVE-2026-24662](https://github.com/advisories/GHSA-cq4p-2r8m-83m6) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | A vulnerability was determined in QianFox FoxCMS up to 1.2.6. The impacted element is an unknown... | — | [CVE-2026-9608](https://github.com/advisories/GHSA-jrpj-9599-5gw6) | 2026-05-27 |
 | <span class="sev sev-low">low</span> | A vulnerability was identified in teableio teable up to 1.9.x. This impacts an unknown function... | — | [CVE-2026-9566](https://github.com/advisories/GHSA-6mmc-c65c-3cjp) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A vulnerability was found in SourceCodester/oretnom23 Hospitals Patient Records Management System... | — | [CVE-2026-9564](https://github.com/advisories/GHSA-hjcg-j78j-2g64) | 2026-05-26 |
@@ -231,3 +247,4 @@ Severity breakdown: <span class="sev sev-high">high</span> 35 · <span class="se
 | <span class="sev sev-low">low</span> | LibreNMS: Cross-Site Scripting in ShowConfigController | composer: librenms/librenms | [CVE-2026-2728](https://github.com/advisories/GHSA-5gm9-622f-qcg5) | 2026-05-18 |
 | <span class="sev sev-low">low</span> | Sveltia CMS: Stored XSS in entry summary rendering via entity-decoded HTML | npm: @sveltia/cms | [GHSA-97r8-rf7q-wmjw](https://github.com/advisories/GHSA-97r8-rf7q-wmjw) | 2026-05-18 |
 | <span class="sev sev-low">low</span> | Mattermost versions 11.5.x &lt;= 11.5.1, 10.11.x &lt;= 10.11.13 fail to escape some variables that... | — | [CVE-2026-3495](https://github.com/advisories/GHSA-jx93-pf6x-874r) | 2026-05-18 |
+| <span class="sev sev-low">low</span> | Versions of the package jsondiffpatch before 0.7.6 are vulnerable to Cross-site Scripting (XSS)... | — | [CVE-2026-8656](https://github.com/advisories/GHSA-2f3m-j83v-344c) | 2026-05-16 |

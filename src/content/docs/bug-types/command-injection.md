@@ -1,15 +1,15 @@
 ---
 title: "Command Injection"
-description: "78 recently disclosed Command Injection advisories."
+description: "82 recently disclosed Command Injection advisories."
 sidebar:
   order: 8
   badge:
-    text: "78"
+    text: "82"
 ---
 
-**78** advisories classified as **Command Injection**, disclosed between **2026-05-16** and **2026-05-27**.
+**82** advisories classified as **Command Injection**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 8 · <span class="sev sev-high">high</span> 42 · <span class="sev sev-moderate">moderate</span> 12 · <span class="sev sev-low">low</span> 16
+Severity breakdown: <span class="sev sev-critical">critical</span> 9 · <span class="sev sev-high">high</span> 45 · <span class="sev sev-moderate">moderate</span> 12 · <span class="sev sev-low">low</span> 16
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 8 · <span cl
 | <span class="sev sev-critical">critical</span> | 9router: Unauthenticated Remote Code Execution via unprotected MCP custom plugin routes | npm: 9router | [CVE-2026-46339](https://github.com/advisories/GHSA-fhh6-4qxv-rpqj) | 2026-05-19 |
 | <span class="sev sev-critical">critical</span> | Kopia: RCE via SSH ProxyCommand Injection | go: github.com/kopia/kopia | [CVE-2026-45695](https://github.com/advisories/GHSA-2q4c-3mrw-63c3) | 2026-05-19 |
 | <span class="sev sev-critical">critical</span> | An OS command injection vulnerability in the /stream-to-vlc Express route in hitarth-gg Zenshin... | — | [CVE-2026-37281](https://github.com/advisories/GHSA-m4v3-5453-5w8r) | 2026-05-19 |
+| <span class="sev sev-critical">critical</span> | PDF Export Module used in DHTMLX's products Gantt and Scheduler is vulnerable to Remote Code... | — | [CVE-2026-41553](https://github.com/advisories/GHSA-qc73-55rc-fgph) | 2026-05-15 |
 | <span class="sev sev-high">high</span> | Command injection in Raynet rvia version 12.6.4392.49-amd64.deb allows adversaries to execute... | — | [CVE-2026-38945](https://github.com/advisories/GHSA-6j46-7pm3-f2jp) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | A highly authenticated attacker can alter the config generator injecting a payload into future... | — | [CVE-2026-40852](https://github.com/advisories/GHSA-4334-w3q6-m8g5) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | Tanium addressed an unauthorized code execution vulnerability in Connect. | — | [CVE-2026-9207](https://github.com/advisories/GHSA-4p47-gj2p-5wr9) | 2026-05-27 |
@@ -63,6 +64,9 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 8 · <span cl
 | <span class="sev sev-high">high</span> | In ScadaBR version 1.2.0, an OS Command Injection vulnerability could allow an attacker to... | — | [CVE-2026-8603](https://github.com/advisories/GHSA-mj8w-xgc5-j265) | 2026-05-19 |
 | <span class="sev sev-high">high</span> | A command injection vulnerability exists in the /cgi-bin/tools/ajax_cmd endpoint of Panabit PAP... | — | [CVE-2026-36828](https://github.com/advisories/GHSA-wppq-8vc8-2347) | 2026-05-19 |
 | <span class="sev sev-high">high</span> | ngrok v4.3.3 and 5.0.0-beta.2 is vulnerable to Command Injection. | — | [CVE-2025-57282](https://github.com/advisories/GHSA-qr28-p3wr-mxq3) | 2026-05-18 |
+| <span class="sev sev-high">high</span> | AVideo: OS command injection in on_publish.php execAsync via unescaped m3u8 URL | composer: WWBN/AVideo | [CVE-2026-45578](https://github.com/advisories/GHSA-xw67-cg5f-4m2r) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Oinone Pamirs 7.0.0 contains a command injection vulnerability in CommandHelper.executeCommands.... | — | [CVE-2026-39054](https://github.com/advisories/GHSA-3vmq-hg3m-f8qq) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Improper input validation in Delphix Continuous Data connectors allows an authenticated user to... | — | [CVE-2026-8654](https://github.com/advisories/GHSA-x5cx-4h7g-fcf9) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | A security vulnerability has been detected in FoundDream miniclawd up to... | — | [CVE-2026-9452](https://github.com/advisories/GHSA-5pqf-2j34-6h89) | 2026-05-26 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was determined in NousResearch hermes-agent up to... | — | [CVE-2026-9367](https://github.com/advisories/GHSA-h9mm-g7gx-9mx6) | 2026-05-26 |
 | <span class="sev sev-medium">medium</span> | Improper neutralization of special elements used in a command ('command injection') in M365... | — | [CVE-2026-42827](https://github.com/advisories/GHSA-3x26-xpc6-wm74) | 2026-05-26 |

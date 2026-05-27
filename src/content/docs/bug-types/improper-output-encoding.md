@@ -2,12 +2,12 @@
 title: "Improper Output Encoding"
 description: "4 recently disclosed Improper Output Encoding advisories."
 sidebar:
-  order: 32
+  order: 33
   badge:
     text: "4"
 ---
 
-**4** advisories classified as **Improper Output Encoding**, disclosed between **2026-05-16** and **2026-05-27**.
+**4** advisories classified as **Improper Output Encoding**, disclosed between **2026-05-14** and **2026-05-27**.
 
 Severity breakdown: <span class="sev sev-moderate">moderate</span> 1 · <span class="sev sev-low">low</span> 3
 

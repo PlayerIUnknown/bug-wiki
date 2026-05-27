@@ -1,15 +1,15 @@
 ---
 title: "Memory Safety"
-description: "189 recently disclosed Memory Safety advisories."
+description: "227 recently disclosed Memory Safety advisories."
 sidebar:
   order: 4
   badge:
-    text: "189"
+    text: "227"
 ---
 
-**189** advisories classified as **Memory Safety**, disclosed between **2026-05-16** and **2026-05-27**.
+**227** advisories classified as **Memory Safety**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 16 · <span class="sev sev-high">high</span> 110 · <span class="sev sev-moderate">moderate</span> 47 · <span class="sev sev-low">low</span> 16
+Severity breakdown: <span class="sev sev-critical">critical</span> 17 · <span class="sev sev-high">high</span> 127 · <span class="sev sev-moderate">moderate</span> 62 · <span class="sev sev-low">low</span> 21
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 16 · <span c
 | <span class="sev sev-critical">critical</span> | A vulnerability was found in lwIP up to 2.2.1. Affected is the function snmp_parse_inbound_frame... | — | [CVE-2026-8836](https://github.com/advisories/GHSA-3w8m-3w76-f6mh) | 2026-05-18 |
 | <span class="sev sev-critical">critical</span> | Crypt::OpenSSL::PKCS12 versions through 1.94 for Perl have out of bound (OOB) write flaws.  When... | — | [CVE-2026-8507](https://github.com/advisories/GHSA-3qmj-qw66-fwx8) | 2026-05-17 |
 | <span class="sev sev-critical">critical</span> | libbabl 0.1.62 contains a broken double free detection vulnerability that allows attackers to... | — | [CVE-2020-37239](https://github.com/advisories/GHSA-4fvf-cvgm-9hvc) | 2026-05-16 |
+| <span class="sev sev-critical">critical</span> | Use after free in Mojo in Google Chrome prior to 148.0.7778.168 allowed a remote attacker to... | — | [CVE-2026-8580](https://github.com/advisories/GHSA-x92g-vvxp-v39w) | 2026-05-14 |
 | <span class="sev sev-high">high</span> | IBM Aspera High-Speed Transfer Endpoint 3.7.4 through 4.4.7 Fix Pack 1 and IBM Aspera High-Speed... | — | [CVE-2026-8180](https://github.com/advisories/GHSA-fqw5-w9px-94f7) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | IBM Aspera High-Speed Transfer Endpoint 3.7.4 through 4.4.7 Fix Pack 1 and IBM Aspera High-Speed... | — | [CVE-2026-8179](https://github.com/advisories/GHSA-mf5h-x3qw-xr56) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | A flaw has been found in UTT HiPER 1250GW up to 3.2.7-210907-180535. Affected by this issue is... | — | [CVE-2026-9632](https://github.com/advisories/GHSA-w4xq-7wm3-fmq4) | 2026-05-27 |
@@ -139,6 +140,23 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 16 · <span c
 | <span class="sev sev-high">high</span> | Allok Fast AVI MPEG Splitter 1.2 contains a stack based buffer overflow vulnerability that allows... | — | [CVE-2018-25322](https://github.com/advisories/GHSA-4jxc-fp5r-3g28) | 2026-05-17 |
 | <span class="sev sev-high">high</span> | Allok AVI DivX MPEG to DVD Converter 2.6.1217 contains a structured exception handler buffer... | — | [CVE-2018-25323](https://github.com/advisories/GHSA-mgqh-f588-pvcg) | 2026-05-17 |
 | <span class="sev sev-high">high</span> | VX Search 10.6.18 contains a local buffer overflow vulnerability that allows attackers to... | — | [CVE-2018-25328](https://github.com/advisories/GHSA-wcf6-c97r-gp58) | 2026-05-17 |
+| <span class="sev sev-high">high</span> | radare2 6.1.5 contains a use-after-free vulnerability in the gdbr_pids_list() function within the... | — | [CVE-2026-8696](https://github.com/advisories/GHSA-8j42-xqfj-g726) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | radare2 6.1.5 contains a use-after-free vulnerability in the gdbr_threads_list() function that... | — | [CVE-2026-8695](https://github.com/advisories/GHSA-jrmh-3vm7-w5m4) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Out of bounds write in AMD AMDGV_CMD_GET_DIAG_DATA ioctl handler could allow a local user to... | — | [CVE-2025-54517](https://github.com/advisories/GHSA-84gc-54qf-v3jp) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | An out of bounds write within the AMD Platform Management Framework (PMF) could allow an attacker... | — | [CVE-2025-29935](https://github.com/advisories/GHSA-rwhw-hw5r-w3cf) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Improper restriction of operations within the bounds of a memory buffer in the AMD secure... | — | [CVE-2023-31317](https://github.com/advisories/GHSA-j9fg-4xxv-qcp6) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | An improper input validation vulnerability within the AMD Platform Management Framework (PMF)... | — | [CVE-2025-48519](https://github.com/advisories/GHSA-g9q8-j7rw-6w88) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | An improper input validation vulnerability within the AMD Platform Management Framework (PMF)... | — | [CVE-2025-52540](https://github.com/advisories/GHSA-52rq-4m29-jc22) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Use after free in GPU in Google Chrome prior to 148.0.7778.168 allowed a remote attacker to... | — | [CVE-2026-8581](https://github.com/advisories/GHSA-xw77-7rcc-vw8q) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Use after free in Extensions in Google Chrome on Mac prior to 148.0.7778.168 allowed an attacker... | — | [CVE-2026-8587](https://github.com/advisories/GHSA-gqc5-p594-9chj) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Use after free in Core in Google Chrome on Windows prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8574](https://github.com/advisories/GHSA-r6g5-hhqh-h5g4) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Out of bounds write in Codecs in Google Chrome on Mac prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8569](https://github.com/advisories/GHSA-m34r-5p3p-q822) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Use after free in UI in Google Chrome prior to 148.0.7778.168 allowed a remote attacker who had... | — | [CVE-2026-8575](https://github.com/advisories/GHSA-pwc7-pghh-4vww) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Use after free in Accessibility in Google Chrome prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8557](https://github.com/advisories/GHSA-wh82-47gg-p482) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Out of bounds write in Fonts in Google Chrome prior to 148.0.7778.168 allowed a remote attacker... | — | [CVE-2026-8558](https://github.com/advisories/GHSA-7m72-mq6q-p26x) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Use after free in GTK in Google Chrome on Windows prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8555](https://github.com/advisories/GHSA-v234-76xr-355f) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Use after free in Downloads in Google Chrome prior to 148.0.7778.168 allowed a remote attacker... | — | [CVE-2026-8551](https://github.com/advisories/GHSA-v77q-jqj8-8vvq) | 2026-05-14 |
+| <span class="sev sev-high">high</span> | Out of bounds write in Media in Google Chrome prior to 148.0.7778.168 allowed a remote attacker... | — | [CVE-2026-8548](https://github.com/advisories/GHSA-39w8-2393-mh75) | 2026-05-14 |
 | <span class="sev sev-medium">medium</span> | A security vulnerability has been detected in TeamSpeak 3 Server up to 3.13.7. This vulnerability... | — | [CVE-2026-4391](https://github.com/advisories/GHSA-h574-9fvh-93j7) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | A weakness has been identified in TeamSpeak 3 Server up to 3.13.7. This affects the function... | — | [CVE-2026-4390](https://github.com/advisories/GHSA-cr8m-87qj-3732) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | libusb before version 1.0.30 contains a one-byte out-of-bounds read vulnerability in... | — | [CVE-2026-47104](https://github.com/advisories/GHSA-fh6g-r8pf-wqgw) | 2026-05-27 |
@@ -186,6 +204,21 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 16 · <span c
 | <span class="sev sev-medium">medium</span> | ImageMagick: Out-of-Bounds Read in connected components when the user supplies an invalid keep-top define | nuget: Magick.NET-Q16-AnyCPU | [CVE-2026-45359](https://github.com/advisories/GHSA-vhrh-72hq-w8m7) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | ImageMagick: Heap Buffer Over-Read in IPTC encoder | nuget: Magick.NET-Q16-AnyCPU | [CVE-2026-42326](https://github.com/advisories/GHSA-7wff-wpr6-vmhm) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | Internet Download Manager 6.38.12 contains a buffer overflow vulnerability in the Scheduler... | — | [CVE-2020-37234](https://github.com/advisories/GHSA-5wxv-f8rx-4924) | 2026-05-16 |
+| <span class="sev sev-medium">medium</span> | rkyv: Panic safety bugs in `InlineVec::clear` and `SerVec::clear` enable arbitrary code execution | rust: rkyv | [GHSA-vfvv-c25p-m7mm](https://github.com/advisories/GHSA-vfvv-c25p-m7mm) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Imager versions through 1.030 for Perl allow a heap out of bounds (OOB) write on crafted multi... | — | [CVE-2026-8669](https://github.com/advisories/GHSA-6275-mpwc-pq3g) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Imager::File::GIF versions through 1.002 for Perl allow a heap out of bounds (OOB) write on... | — | [CVE-2026-8454](https://github.com/advisories/GHSA-8r2w-8p2v-h4g4) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Out-of-bounds write vulnerability in the distributed file system module. Impact: Successful... | — | [CVE-2026-41970](https://github.com/advisories/GHSA-37mq-vvr9-ppr8) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | A buffer overflow vulnerability within AMD Sensor Fusion Hub Driver can allow a local attacker to... | — | [CVE-2025-29944](https://github.com/advisories/GHSA-4f5c-wcxh-wgv3) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Insufficient parameter sanitization in AMD Secure Processor (ASP) TEE SOC Driver could allow an... | — | [CVE-2025-66664](https://github.com/advisories/GHSA-gm2x-9p5x-p992) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | An out of bounds read within the AMD Platform Management Framework (PMF) could allow an attacker... | — | [CVE-2025-29937](https://github.com/advisories/GHSA-qr28-7prp-37fx) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | An out-of-bounds read in power management firmware by a malicious local attacker with low... | — | [CVE-2025-0044](https://github.com/advisories/GHSA-vjjp-rpjm-8fq9) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Improper Input validation in the AMD Secure Processor (ASP) PCI driver may allow a local attacker... | — | [CVE-2025-0045](https://github.com/advisories/GHSA-jghc-g6xj-rr96) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | An improper input validation vulnerability within the AMD Platform Management Framework (PMF)... | — | [CVE-2025-48520](https://github.com/advisories/GHSA-mcj8-g2g4-fg5g) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Improper input validation in the AMD Secure Processor (ASP) PCI driver could allow a local... | — | [CVE-2025-48521](https://github.com/advisories/GHSA-wf3c-3hhh-c9vv) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Heap buffer overflow in SwiftShader in Google Chrome on Mac and iOS prior to 148.0.7778.168... | — | [CVE-2026-8560](https://github.com/advisories/GHSA-5cf7-j3cg-f6cx) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Heap buffer overflow in GPU in Google Chrome on Android prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8552](https://github.com/advisories/GHSA-g2xv-4f6c-h6v9) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Use after free in Google Lens in Google Chrome prior to 148.0.7778.168 allowed a remote attacker... | — | [CVE-2026-8550](https://github.com/advisories/GHSA-7v7v-cf8j-p265) | 2026-05-14 |
+| <span class="sev sev-medium">medium</span> | Out of bounds read in FileSystem in Google Chrome on Mac prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8543](https://github.com/advisories/GHSA-h69r-vw7v-6c65) | 2026-05-14 |
 | <span class="sev sev-low">low</span> | A security flaw has been discovered in Squirrel up to 3.2. Impacted is the function ReadObject of... | — | [CVE-2026-9541](https://github.com/advisories/GHSA-w3m6-w27h-v4g9) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A weakness has been identified in GNU LibreDWG up to 0.14. The impacted element is the function... | — | [CVE-2026-9530](https://github.com/advisories/GHSA-x5hm-p5rv-v4c7) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A weakness has been identified in GNU LibreDWG up to 0.14. Affected is the function... | — | [CVE-2026-9504](https://github.com/advisories/GHSA-7fc3-9hrj-6779) | 2026-05-26 |
@@ -202,3 +235,8 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 16 · <span c
 | <span class="sev sev-low">low</span> | A vulnerability was determined in omec-project amf up to 2.1.3-dev. Impacted is the function... | — | [CVE-2026-8779](https://github.com/advisories/GHSA-fxvj-wqv2-xgcq) | 2026-05-18 |
 | <span class="sev sev-low">low</span> | A security flaw has been discovered in Open5GS up to 2.7.7. Affected by this issue is the... | — | [CVE-2026-8746](https://github.com/advisories/GHSA-49g8-77wh-w2gp) | 2026-05-17 |
 | <span class="sev sev-low">low</span> | A vulnerability was found in Investintech SlimPDFReader up to 2.0.13. Affected by this... | — | [CVE-2026-8733](https://github.com/advisories/GHSA-j7p9-2c5r-5rg7) | 2026-05-17 |
+| <span class="sev sev-low">low</span> | Stack overflow vulnerability in the media platform. Impact: Successful exploitation of this... | — | [CVE-2026-41963](https://github.com/advisories/GHSA-mrjv-j4g7-xx5r) | 2026-05-15 |
+| <span class="sev sev-low">low</span> | An out of bounds read in the remote management firmware could allow a privileged attacker read a... | — | [CVE-2024-21950](https://github.com/advisories/GHSA-78q7-8wjv-6g7x) | 2026-05-15 |
+| <span class="sev sev-low">low</span> | Out of bounds read in GPU in Google Chrome on Linux prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8578](https://github.com/advisories/GHSA-wxm5-8hjp-cm79) | 2026-05-14 |
+| <span class="sev sev-low">low</span> | Inappropriate implementation in ANGLE in Google Chrome on Windows prior to 148.0.7778.168 allowed... | — | [CVE-2026-8556](https://github.com/advisories/GHSA-5pg5-5cwg-mr85) | 2026-05-14 |
+| <span class="sev sev-low">low</span> | Object corruption in Compositing in Google Chrome prior to 148.0.7778.168 allowed a remote... | — | [CVE-2026-8545](https://github.com/advisories/GHSA-6637-whm9-6p45) | 2026-05-14 |

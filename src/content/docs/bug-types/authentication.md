@@ -1,15 +1,15 @@
 ---
 title: "Authentication"
-description: "56 recently disclosed Authentication advisories."
+description: "65 recently disclosed Authentication advisories."
 sidebar:
-  order: 13
+  order: 11
   badge:
-    text: "56"
+    text: "65"
 ---
 
-**56** advisories classified as **Authentication**, disclosed between **2026-05-16** and **2026-05-27**.
+**65** advisories classified as **Authentication**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 16 · <span class="sev sev-high">high</span> 22 · <span class="sev sev-moderate">moderate</span> 13 · <span class="sev sev-low">low</span> 4
+Severity breakdown: <span class="sev sev-critical">critical</span> 19 · <span class="sev sev-high">high</span> 24 · <span class="sev sev-moderate">moderate</span> 17 · <span class="sev sev-low">low</span> 4
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,9 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 16 · <span c
 | <span class="sev sev-critical">critical</span> | Authorization Bypass vulnerability in Creartia's ICMS software could allow an attacker to gain... | — | [CVE-2026-4320](https://github.com/advisories/GHSA-gg2r-86qc-9w57) | 2026-05-18 |
 | <span class="sev sev-critical">critical</span> | WordPress Plugin Peugeot Music 1.0 contains an arbitrary file upload vulnerability that allows... | — | [CVE-2018-25335](https://github.com/advisories/GHSA-gvq2-4mf3-84fh) | 2026-05-17 |
 | <span class="sev sev-critical">critical</span> | GitBucket 4.23.1 contains an unauthenticated remote code execution vulnerability that allows... | — | [CVE-2018-25332](https://github.com/advisories/GHSA-5r94-357g-jqj4) | 2026-05-17 |
+| <span class="sev sev-critical">critical</span> | iDS6 DSSPro Digital Signage System 6.2 contains a CAPTCHA security bypass vulnerability that... | — | [CVE-2020-37228](https://github.com/advisories/GHSA-3rx5-cvg5-f68h) | 2026-05-16 |
+| <span class="sev sev-critical">critical</span> | phpMyFAQ before 4.1.2 contains an improper restriction of excessive authentication attempts... | — | [CVE-2026-45010](https://github.com/advisories/GHSA-6626-79jh-5ccr) | 2026-05-15 |
+| <span class="sev sev-critical">critical</span> | The Form Notify plugin for WordPress is vulnerable to Authentication Bypass in versions up to and... | — | [CVE-2026-5229](https://github.com/advisories/GHSA-6cpv-j32f-rqmr) | 2026-05-15 |
 | <span class="sev sev-high">high</span> | Authentication Bypass Using an Alternate Path or Channel vulnerability in revmakx Backup and... | — | [CVE-2026-42760](https://github.com/advisories/GHSA-89j6-x8jj-2j36) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | Authentication Bypass Using an Alternate Path or Channel vulnerability in Themeisle Disable... | — | [CVE-2026-42749](https://github.com/advisories/GHSA-4x6f-959m-mvmq) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | Authentication Bypass Using an Alternate Path or Channel vulnerability in ZAYTECH Smart Online... | — | [CVE-2026-42745](https://github.com/advisories/GHSA-fw9h-5wwp-r96p) | 2026-05-27 |
@@ -51,6 +54,8 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 16 · <span c
 | <span class="sev sev-high">high</span> | ruby-jwt: Empty-key HMAC bypass; cross-language sibling of CVE-2026-44351 | rubygems: jwt | [CVE-2026-45363](https://github.com/advisories/GHSA-c32j-vqhx-rx3x) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | TinyIce: Missing authentication on WebRTC ingest endpoint allows unauthorized stream injection | go: github.com/DatanoiseTV/tinyice | [CVE-2026-45327](https://github.com/advisories/GHSA-p7c4-8x34-8j8f) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | eduMFA Passkeys: missing expiration flag may allow replay attacks and reuse of old challenges | pip: edumfa | [GHSA-j5rm-v3vh-vx94](https://github.com/advisories/GHSA-j5rm-v3vh-vx94) | 2026-05-18 |
+| <span class="sev sev-high">high</span> | AVideo's Meet plugin: `uploadRecordedVideo.json.php` derives `users_id` from the uploaded filename and calls passwordless `User-&gt;login()`, allowing any caller with the Meet shared secret to obtain a session as arbitrary users including admin | composer: WWBN/AVideo | [GHSA-qxvm-r42f-5p8j](https://github.com/advisories/GHSA-qxvm-r42f-5p8j) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Better Auth: Rate limiter keys IPv6 addresses individually and is bypassable via prefix rotation | npm: better-auth | [CVE-2026-45364](https://github.com/advisories/GHSA-p6v2-xcpg-h6xw) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | Yamcs has No Rate Limiting on Authentication Endpoint | maven: org.yamcs:yamcs-core | [CVE-2026-44596](https://github.com/advisories/GHSA-w5r6-mcgq-7pq4) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | Authentication Bypass Using an Alternate Path or Channel vulnerability in ThemeHigh Stripe... | — | [CVE-2026-45217](https://github.com/advisories/GHSA-rpvx-ppgf-2678) | 2026-05-26 |
 | <span class="sev sev-medium">medium</span> | A vulnerability was determined in Tiandy Easy7 Integrated Management Platform 7.17.0. This issue... | — | [CVE-2026-9466](https://github.com/advisories/GHSA-7frc-fvv8-6vw2) | 2026-05-26 |
@@ -64,6 +69,10 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 16 · <span c
 | <span class="sev sev-medium">medium</span> | An issue in Intelbras VIP-1230-D-G4 Version V2.800.00IB00C.0.T allows a remote attacker to obtain... | — | [CVE-2026-36438](https://github.com/advisories/GHSA-6p33-rpvq-f3c3) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | Neotoma: Unauthenticated Inspector/API access via reverse-proxy loopback auth bypass | npm: neotoma | [CVE-2026-45577](https://github.com/advisories/GHSA-5cvp-p7p4-mcx9) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | A weakness has been identified in Sanluan PublicCMS 5.202506.d. This issue affects the function... | — | [CVE-2026-8737](https://github.com/advisories/GHSA-cm9c-h987-49f4) | 2026-05-17 |
+| <span class="sev sev-medium">medium</span> | AVideo: 2FA toggle endpoint has no CSRF protection, letting an attacker page silently disable a logged-in victim's 2FA | composer: WWBN/AVideo | [CVE-2026-45610](https://github.com/advisories/GHSA-3mv2-vmwh-rwfx) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | arnika is affected by medium-severity issues in UDP rotation, PQC handling, and KMS TLS | go: github.com/arnika-project/arnika | [GHSA-rc6v-5rmx-w5mv](https://github.com/advisories/GHSA-rc6v-5rmx-w5mv) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Better Auth: OAuth callback accepts mismatched `state` when cookie-backed state storage is used without PKCE | npm: better-auth | [GHSA-wxw3-q3m9-c3jr](https://github.com/advisories/GHSA-wxw3-q3m9-c3jr) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Hedera Guardian through 3.5.1 contains an authentication bypass vulnerability in the GET /api/v1... | — | [CVE-2026-45248](https://github.com/advisories/GHSA-5v4v-3g9q-mh5j) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | A vulnerability was identified in QianFox FoxCMS up to 1.2.6. This affects the function Edit of... | — | [CVE-2026-9609](https://github.com/advisories/GHSA-8w64-6cpx-85ph) | 2026-05-27 |
 | <span class="sev sev-low">low</span> | A security vulnerability has been detected in Besen BS20 EV Charging Station up to 20260426. This... | — | [CVE-2026-9398](https://github.com/advisories/GHSA-vvwr-2pc3-326q) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | A security vulnerability has been detected in ItzCrazyKns Vane up to 1.12.1. Affected by this... | — | [CVE-2026-9371](https://github.com/advisories/GHSA-wp4r-2xxm-f94x) | 2026-05-26 |

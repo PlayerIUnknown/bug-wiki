@@ -7,7 +7,7 @@ sidebar:
     text: "5"
 ---
 
-**5** advisories classified as **Session Management**, disclosed between **2026-05-16** and **2026-05-27**.
+**5** advisories classified as **Session Management**, disclosed between **2026-05-14** and **2026-05-27**.
 
 Severity breakdown: <span class="sev sev-critical">critical</span> 1 · <span class="sev sev-high">high</span> 1 · <span class="sev sev-moderate">moderate</span> 2 · <span class="sev sev-low">low</span> 1
 

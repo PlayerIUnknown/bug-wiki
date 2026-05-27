@@ -1,15 +1,15 @@
 ---
 title: "Open Redirect"
-description: "11 recently disclosed Open Redirect advisories."
+description: "12 recently disclosed Open Redirect advisories."
 sidebar:
   order: 23
   badge:
-    text: "11"
+    text: "12"
 ---
 
-**11** advisories classified as **Open Redirect**, disclosed between **2026-05-16** and **2026-05-27**.
+**12** advisories classified as **Open Redirect**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-high">high</span> 2 · <span class="sev sev-moderate">moderate</span> 7 · <span class="sev sev-low">low</span> 2
+Severity breakdown: <span class="sev sev-high">high</span> 2 · <span class="sev sev-moderate">moderate</span> 8 · <span class="sev sev-low">low</span> 2
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -22,5 +22,6 @@ Severity breakdown: <span class="sev sev-high">high</span> 2 · <span class="sev
 | <span class="sev sev-medium">medium</span> | Improper input validation in the external authentication provider flow in Devolutions Server... | — | [CVE-2026-9245](https://github.com/advisories/GHSA-3v98-q7qw-m4cr) | 2026-05-26 |
 | <span class="sev sev-medium">medium</span> | Umbraco.Cms: Open Redirect Vulnerability in Surface Controllers | nuget: Umbraco.Cms | [CVE-2026-46616](https://github.com/advisories/GHSA-2qjj-h6wp-c7h7) | 2026-05-21 |
 | <span class="sev sev-medium">medium</span> | ArcGIS Server contains an input validation weakness in the login redirection workflow. An... | — | [CVE-2026-2813](https://github.com/advisories/GHSA-48m7-r7vc-4m4f) | 2026-05-20 |
+| <span class="sev sev-medium">medium</span> | SimpleSAMLphp casserver: Open Redirect in logout | composer: simplesamlphp/simplesamlphp-module-casserver | [CVE-2025-65954](https://github.com/advisories/GHSA-cvrm-5hp6-h523) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | Apache Shiro’s Jakarta EE module used the HTTP Referer header in certain cases to issue redirect... | — | [CVE-2026-48589](https://github.com/advisories/GHSA-7pq2-fhx9-x464) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | action/cookie.php in ecrire in SPIP before 4.4.15 is prone to an open redirect vulnerability. | — | [CVE-2026-48832](https://github.com/advisories/GHSA-r5pm-523h-5x7q) | 2026-05-26 |

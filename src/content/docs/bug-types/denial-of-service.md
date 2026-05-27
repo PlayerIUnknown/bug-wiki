@@ -1,15 +1,15 @@
 ---
 title: "Denial of Service"
-description: "56 recently disclosed Denial of Service advisories."
+description: "59 recently disclosed Denial of Service advisories."
 sidebar:
   order: 12
   badge:
-    text: "56"
+    text: "59"
 ---
 
-**56** advisories classified as **Denial of Service**, disclosed between **2026-05-16** and **2026-05-27**.
+**59** advisories classified as **Denial of Service**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-high">high</span> 23 · <span class="sev sev-moderate">moderate</span> 29 · <span class="sev sev-low">low</span> 4
+Severity breakdown: <span class="sev sev-high">high</span> 25 · <span class="sev sev-moderate">moderate</span> 30 · <span class="sev sev-low">low</span> 4
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -36,6 +36,8 @@ Severity breakdown: <span class="sev sev-high">high</span> 23 · <span class="se
 | <span class="sev sev-high">high</span> | In tinyMQTT commit 6226ade15bd4f97be2d196352e64dd10937c1962 (2024-02-18), the broker mishandles... | — | [CVE-2025-56352](https://github.com/advisories/GHSA-m5jh-ppcv-76xr) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | iskorotkov/avro: CPU Exhaustion in Decoder | go: github.com/iskorotkov/avro/v2 | [CVE-2026-46385](https://github.com/advisories/GHSA-w8j3-pq8g-8m7w) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | iskorotkov/avro: Denial-of-Service Vulnerability in Decoder | go: github.com/iskorotkov/avro/v2 | [GHSA-mx64-mj3q-7prj](https://github.com/advisories/GHSA-mx64-mj3q-7prj) | 2026-05-18 |
+| <span class="sev sev-high">high</span> | WordPress Plugin WPGraphQL 1.3.5 contains a denial of service vulnerability that allows... | — | [CVE-2021-47959](https://github.com/advisories/GHSA-3mgf-xgf9-2wg2) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | An issue in Nodemailer smtp_server before v.3.18.3 allows a remote attacker to cause a denial of... | — | [CVE-2026-38728](https://github.com/advisories/GHSA-fv2f-rw9f-v9cm) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | IBM i 7.6, 7.5, 7.4, and 7.3 s vulnerable to a denial-of-service attack due to uncontrolled... | — | [CVE-2026-6936](https://github.com/advisories/GHSA-r635-g5rf-pcvw) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | IBM Db2 11.5.0 through 11.5.9, and 12.1.0 through 12.1.4 is vulnerable to a denial of service... | — | [CVE-2026-6051](https://github.com/advisories/GHSA-xfpq-g5f8-6gqr) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | IBM Db2 11.5.0 through 11.5.9, and 12.1.0 through 12.1.4 is vulnerable to running out of memory... | — | [CVE-2026-6052](https://github.com/advisories/GHSA-gpjv-6r8h-vp58) | 2026-05-27 |
@@ -65,6 +67,7 @@ Severity breakdown: <span class="sev sev-high">high</span> 23 · <span class="se
 | <span class="sev sev-medium">medium</span> | ImageMagick: Policy Bypass in PSD decoder | nuget: Magick.NET-Q16-AnyCPU | [CVE-2026-45031](https://github.com/advisories/GHSA-cwpj-h54c-xjpx) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | brace-expansion: Large numeric range defeats documented `max` DoS protection | npm: brace-expansion | [CVE-2026-45149](https://github.com/advisories/GHSA-jxxr-4gwj-5jf2) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | Mattermost versions 11.5.x &lt;= 11.5.1, 10.11.x &lt;= 10.11.13, 11.4.x &lt;= 11.4.3 fail to limit the... | — | [CVE-2026-2325](https://github.com/advisories/GHSA-m3p3-8frq-q7qh) | 2026-05-18 |
+| <span class="sev sev-medium">medium</span> | Stack exhaustion vulnerability in the MongoDB PHP driver can cause application crashes when... | — | [CVE-2026-6811](https://github.com/advisories/GHSA-vc69-vr6f-4x67) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | twig/intl-extra: Unbounded formatter memoisation in keyed on template-controlled arguments | composer: twig/intl-extra | [CVE-2026-46629](https://github.com/advisories/GHSA-35wc-cvqg-78fp) | 2026-05-21 |
 | <span class="sev sev-low">low</span> | NocoDB: Attachment Size Limit Bypass via Upload-by-URL | npm: nocodb | [CVE-2026-46553](https://github.com/advisories/GHSA-8rwr-f68v-cvw6) | 2026-05-21 |
 | <span class="sev sev-low">low</span> | An unbounded memory reallocation in the charset conversion code in Netatalk 2.0.0 through 4.4.2... | — | [CVE-2026-44070](https://github.com/advisories/GHSA-vmvv-qm72-v4fg) | 2026-05-21 |

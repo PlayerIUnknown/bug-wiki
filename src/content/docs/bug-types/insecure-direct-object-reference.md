@@ -1,15 +1,15 @@
 ---
 title: "Insecure Direct Object Reference (IDOR)"
-description: "26 recently disclosed Insecure Direct Object Reference (IDOR) advisories."
+description: "28 recently disclosed Insecure Direct Object Reference (IDOR) advisories."
 sidebar:
   order: 18
   badge:
-    text: "26"
+    text: "28"
 ---
 
-**26** advisories classified as **Insecure Direct Object Reference (IDOR)**, disclosed between **2026-05-16** and **2026-05-27**.
+**28** advisories classified as **Insecure Direct Object Reference (IDOR)**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 2 · <span class="sev sev-high">high</span> 8 · <span class="sev sev-moderate">moderate</span> 12 · <span class="sev sev-low">low</span> 4
+Severity breakdown: <span class="sev sev-critical">critical</span> 2 · <span class="sev sev-high">high</span> 10 · <span class="sev sev-moderate">moderate</span> 12 · <span class="sev sev-low">low</span> 4
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -23,6 +23,8 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 2 · <span cl
 | <span class="sev sev-high">high</span> | Authorization bypass through User-Controlled key vulnerability in PosCube Hardware Software and... | — | [CVE-2025-13479](https://github.com/advisories/GHSA-j79r-fqf4-6hmx) | 2026-05-21 |
 | <span class="sev sev-high">high</span> | A vulnerability was identified in the ShadowAttribute proposal creation workflow. The add action... | — | [CVE-2026-9136](https://github.com/advisories/GHSA-hfjr-4239-84fm) | 2026-05-20 |
 | <span class="sev sev-high">high</span> | Dify version 1.14.1 and prior contain an authorization bypass vulnerability in the file preview... | — | [CVE-2026-41949](https://github.com/advisories/GHSA-jv3f-qwf9-wvq9) | 2026-05-18 |
+| <span class="sev sev-high">high</span> | Authenticated Sharp users can download unrelated Laravel Storage objects through the generic download endpoint | composer: code16/sharp | [CVE-2026-44692](https://github.com/advisories/GHSA-748w-hm6r-qc7v) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Crabbox prior to v0.12.0 contains a privilege escalation vulnerability that allows users with... | — | [CVE-2026-8629](https://github.com/advisories/GHSA-23m9-rr4p-xpwh) | 2026-05-14 |
 | <span class="sev sev-medium">medium</span> | Authorization Bypass Through User-Controlled Key vulnerability in WP Wham Checkout Files Upload... | — | [CVE-2026-42725](https://github.com/advisories/GHSA-8fmr-v9g7-jcmf) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | An Insecure Direct Object Reference (IDOR) vulnerability was discovered in ONLYOFFICE DocSpace... | — | [CVE-2026-38587](https://github.com/advisories/GHSA-fg53-m88f-73jq) | 2026-05-26 |
 | <span class="sev sev-medium">medium</span> | OutSystems Lifetime is vulnerable to Authorization Bypass Through User-Controlled Key... | — | [CVE-2026-40127](https://github.com/advisories/GHSA-jrw3-h5q4-rwxc) | 2026-05-26 |

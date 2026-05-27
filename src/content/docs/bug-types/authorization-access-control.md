@@ -1,15 +1,15 @@
 ---
 title: "Authorization & Access Control"
-description: "150 recently disclosed Authorization & Access Control advisories."
+description: "166 recently disclosed Authorization & Access Control advisories."
 sidebar:
   order: 5
   badge:
-    text: "150"
+    text: "166"
 ---
 
-**150** advisories classified as **Authorization & Access Control**, disclosed between **2026-05-16** and **2026-05-27**.
+**166** advisories classified as **Authorization & Access Control**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 7 · <span class="sev sev-high">high</span> 34 · <span class="sev sev-moderate">moderate</span> 100 · <span class="sev sev-low">low</span> 9
+Severity breakdown: <span class="sev sev-critical">critical</span> 8 · <span class="sev sev-high">high</span> 40 · <span class="sev sev-moderate">moderate</span> 109 · <span class="sev sev-low">low</span> 9
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 7 · <span cl
 | <span class="sev sev-critical">critical</span> | Missing Authorization vulnerability in Drupal Date iCal allows Forceful Browsing.  This issue... | — | [CVE-2026-8495](https://github.com/advisories/GHSA-7fjf-jmgw-92f2) | 2026-05-20 |
 | <span class="sev sev-critical">critical</span> | Windmill prior to 1.703.2 contains an incorrect default permissions vulnerability in nsjail... | — | [CVE-2026-47107](https://github.com/advisories/GHSA-78hq-926c-2xmr) | 2026-05-19 |
 | <span class="sev sev-critical">critical</span> | Arcane Backend: Missing admin authorization on git repository endpoints allows non-admin users to exfiltrate stored Git credentials and tamper with GitOps configs | go: github.com/getarcaneapp/arcane/backend | [CVE-2026-45625](https://github.com/advisories/GHSA-7h26-hg47-p9hx) | 2026-05-18 |
+| <span class="sev sev-critical">critical</span> | An Improper Access Control vulnerability in several internal API endpoints for Google Cloud... | — | [CVE-2026-2031](https://github.com/advisories/GHSA-5m89-9vmq-75r8) | 2026-05-15 |
 | <span class="sev sev-high">high</span> | Pimcore: Missing Authorization in WebDAV MOVE via unchecked asset move handling | composer: pimcore/pimcore | [CVE-2026-45260](https://github.com/advisories/GHSA-wc7j-g8wx-m2qx) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | Missing Authorization vulnerability in WC Lovers WCFM Membership wc-multivendor-membership allows... | — | [CVE-2026-42753](https://github.com/advisories/GHSA-fq8f-6hrp-6mfv) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | FUXA Vulnerable to Unauthenticated Remote Code Execution via Script Test Mode Authorization Bypass | npm: fuxa-server | [CVE-2026-43947](https://github.com/advisories/GHSA-rg3m-cfq7-g6h6) | 2026-05-26 |
@@ -54,6 +55,12 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 7 · <span cl
 | <span class="sev sev-high">high</span> | Summarize prior to 0.15.1 contains a path traversal vulnerability in the /v1/summarize daemon... | — | [CVE-2026-45242](https://github.com/advisories/GHSA-8jr4-6r33-phwm) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | shopper/framework: Authorization bypass in multiple Livewire admin components | composer: shopper/framework | [GHSA-f946-9qp6-vgch](https://github.com/advisories/GHSA-f946-9qp6-vgch) | 2026-05-18 |
 | <span class="sev sev-high">high</span> | eduMFA: Incorrect InnoDB snapshot isolation possibly allows token reusage | pip: edumfa | [GHSA-qq2p-4282-cfc5](https://github.com/advisories/GHSA-qq2p-4282-cfc5) | 2026-05-18 |
+| <span class="sev sev-high">high</span> | phpMyFAQ before 4.1.2 contains an information disclosure vulnerability in the getIdFromSolutionId... | — | [CVE-2026-46366](https://github.com/advisories/GHSA-cqrw-j4qc-7f9w) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Budibase: `PUT /api/datasources/:datasourceId` is protected only by `TABLE/READ` permission instead of builder access, allowing any authenticated app user to overwrite datasource connection parameters including host, port, and URL | npm: @budibase/server | [CVE-2026-45717](https://github.com/advisories/GHSA-44m2-crh7-f4q2) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | The FOX – Currency Switcher Professional for WooCommerce plugin for WordPress is vulnerable to... | — | [CVE-2026-4094](https://github.com/advisories/GHSA-89r5-8vmx-vfxj) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Incorrect default permissions in the installation directory for the AMD general-purpose input... | — | [CVE-2025-48512](https://github.com/advisories/GHSA-jgpx-6rhq-7873) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Incorrect default permissions in the installation directory for the AMD chipset driver could... | — | [CVE-2026-0432](https://github.com/advisories/GHSA-fh4m-3c22-f984) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | Insufficient policy enforcement in Passwords in Google Chrome on Windows prior to 148.0.7778.168... | — | [CVE-2026-8547](https://github.com/advisories/GHSA-p5mw-jhxg-h7q8) | 2026-05-14 |
 | <span class="sev sev-medium">medium</span> | Missing Authorization vulnerability in Mamunur Rashid The Post Grid allows Exploiting Incorrectly... | — | [CVE-2026-49054](https://github.com/advisories/GHSA-3c8c-p4wx-4q49) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | Missing Authorization vulnerability in Bizswoop Account Manager for WooCommerce allows Exploiting... | — | [CVE-2022-41656](https://github.com/advisories/GHSA-cr7m-pmfg-ggh9) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | Kirby CMS's content locks disclose IDs and emails of inaccessible users from `users.access/list` permissions | composer: getkirby/cms | [CVE-2026-45334](https://github.com/advisories/GHSA-39vq-49qm-r2mc) | 2026-05-27 |
@@ -154,6 +161,15 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 7 · <span cl
 | <span class="sev sev-medium">medium</span> | Mattermost versions 11.5.x &lt;= 11.5.1, 10.11.x &lt;= 10.11.13, 11.4.x &lt;= 11.4.3 fail to validate that... | — | [CVE-2026-28759](https://github.com/advisories/GHSA-8h9w-w78c-vvr3) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | The Feeds for YouTube (YouTube video, channel, and gallery plugin) WordPress plugin before 2.6.4... | — | [CVE-2026-1631](https://github.com/advisories/GHSA-q2vf-5q2q-2gm5) | 2026-05-18 |
 | <span class="sev sev-medium">medium</span> | Mattermost versions 11.5.x &lt;= 11.5.1, 10.11.x &lt;= 10.11.13, 11.4.x &lt;= 11.4.3 fail to check the... | — | [CVE-2026-3637](https://github.com/advisories/GHSA-v549-xx3c-6pc8) | 2026-05-18 |
+| <span class="sev sev-medium">medium</span> | The Multicollab: Content Team Collaboration and Editorial Workflow plugin for WordPress is... | — | [CVE-2025-4202](https://github.com/advisories/GHSA-f4x8-m8jx-pfpg) | 2026-05-16 |
+| <span class="sev sev-medium">medium</span> | The Essential Chat Support plugin for WordPress is vulnerable to authorization bypass in all... | — | [CVE-2026-8681](https://github.com/advisories/GHSA-4fcc-vrwx-v754) | 2026-05-16 |
+| <span class="sev sev-medium">medium</span> | phpMyFAQ before 4.1.2 contains an authorization bypass vulnerability in... | — | [CVE-2026-46362](https://github.com/advisories/GHSA-w9mj-gfrm-hj5x) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | phpMyFAQ: Missing Authorization on Tag Deletion Allows Any Authenticated User to Delete Tags | composer: phpMyFAQ/phpMyFAQ | [CVE-2026-46365](https://github.com/advisories/GHSA-5h62-f8fg-4w7q) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | phpMyFAQ: Ordinary Authenticated User Can Access Admin-Only API Endpoints Due to Insufficient Authorization Check | composer: phpMyFAQ/phpMyFAQ | [CVE-2026-45009](https://github.com/advisories/GHSA-9r8r-x3vg-6xh4) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | phpMyFAQ before 4.1.2 contains missing permission checks in ConfigurationTabController.php where... | — | [CVE-2026-45007](https://github.com/advisories/GHSA-p26v-fx3x-r2rp) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | The Classified Listing – AI-Powered Classified ads &amp; Business Directory Plugin plugin for... | — | [CVE-2026-7563](https://github.com/advisories/GHSA-wh75-4gj8-68pm) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | The Smartcat Translator for WPML plugin for WordPress is vulnerable to unauthorized modification... | — | [CVE-2026-4683](https://github.com/advisories/GHSA-3rhq-g36f-cvc7) | 2026-05-15 |
+| <span class="sev sev-medium">medium</span> | Insecure default configuration state of DDR5 memory module by AGESA Bootloader Firmware could... | — | [CVE-2025-48516](https://github.com/advisories/GHSA-jfhv-mg7w-4348) | 2026-05-15 |
 | <span class="sev sev-low">low</span> | Incorrect authorization vulnerability in IO Module functionality in Synology Surveillance Station... | — | [CVE-2024-47272](https://github.com/advisories/GHSA-8486-g6w4-85hc) | 2026-05-27 |
 | <span class="sev sev-low">low</span> | A security vulnerability has been detected in QuantumNous new-api up to 0.12.1. This affects the... | — | [CVE-2026-9306](https://github.com/advisories/GHSA-cgrh-9fc9-55f9) | 2026-05-26 |
 | <span class="sev sev-low">low</span> | Twig: Sandbox property allowlist bypass via the `column` filter (array_column on objects) | composer: twig/twig | [CVE-2026-46635](https://github.com/advisories/GHSA-vcc8-phrv-43wj) | 2026-05-21 |

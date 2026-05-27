@@ -2,12 +2,12 @@
 title: "Hard-coded Credentials"
 description: "9 recently disclosed Hard-coded Credentials advisories."
 sidebar:
-  order: 25
+  order: 27
   badge:
     text: "9"
 ---
 
-**9** advisories classified as **Hard-coded Credentials**, disclosed between **2026-05-16** and **2026-05-27**.
+**9** advisories classified as **Hard-coded Credentials**, disclosed between **2026-05-14** and **2026-05-27**.
 
 Severity breakdown: <span class="sev sev-critical">critical</span> 4 · <span class="sev sev-high">high</span> 1 · <span class="sev sev-moderate">moderate</span> 4
 

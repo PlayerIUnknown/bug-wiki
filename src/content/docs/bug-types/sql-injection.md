@@ -1,15 +1,15 @@
 ---
 title: "SQL Injection"
-description: "122 recently disclosed SQL Injection advisories."
+description: "126 recently disclosed SQL Injection advisories."
 sidebar:
   order: 6
   badge:
-    text: "122"
+    text: "126"
 ---
 
-**122** advisories classified as **SQL Injection**, disclosed between **2026-05-16** and **2026-05-27**.
+**126** advisories classified as **SQL Injection**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 12 · <span class="sev sev-high">high</span> 95 · <span class="sev sev-moderate">moderate</span> 15
+Severity breakdown: <span class="sev sev-critical">critical</span> 13 · <span class="sev sev-high">high</span> 97 · <span class="sev sev-moderate">moderate</span> 16
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -25,6 +25,7 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 12 · <span c
 | <span class="sev sev-critical">critical</span> | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')... | — | [CVE-2026-39531](https://github.com/advisories/GHSA-q5xx-h8cq-mvvf) | 2026-05-21 |
 | <span class="sev sev-critical">critical</span> | NextGEN Gallery version prior to 4.2.1 are vulnerable to authenticated SQL injection via the ... | — | [CVE-2026-9059](https://github.com/advisories/GHSA-q977-85xc-w698) | 2026-05-20 |
 | <span class="sev sev-critical">critical</span> | SureCart version prior to 4.2.1 are vulnerable to authenticated SQL injection via multiple... | — | [CVE-2026-9065](https://github.com/advisories/GHSA-qp65-j7f9-qv73) | 2026-05-20 |
+| <span class="sev sev-critical">critical</span> | phpMyFAQ before 4.1.2 contains an unauthenticated SQL injection vulnerability in BuiltinCaptcha:... | — | [CVE-2026-46364](https://github.com/advisories/GHSA-ch9q-c9mp-j5gq) | 2026-05-15 |
 | <span class="sev sev-high">high</span> | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')... | — | [CVE-2026-49046](https://github.com/advisories/GHSA-qf22-3mph-6276) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')... | — | [CVE-2026-42730](https://github.com/advisories/GHSA-m566-c35v-7wr3) | 2026-05-27 |
 | <span class="sev sev-high">high</span> | An low privileged remote attacker can exploit an unauthenticated SQL Injection vulnerability in... | — | [CVE-2026-40849](https://github.com/advisories/GHSA-73x2-wp2m-2vqg) | 2026-05-27 |
@@ -120,6 +121,8 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 12 · <span c
 | <span class="sev sev-high">high</span> | LayerBB 1.1.4 contains an SQL injection vulnerability that allows unauthenticated attackers to... | — | [CVE-2021-47954](https://github.com/advisories/GHSA-c38h-whgr-4j82) | 2026-05-16 |
 | <span class="sev sev-high">high</span> | Supsystic Ultimate Maps 1.1.12 contains an SQL injection vulnerability that allows... | — | [CVE-2020-37242](https://github.com/advisories/GHSA-fcvr-cmjg-8wqj) | 2026-05-16 |
 | <span class="sev sev-high">high</span> | Fuel CMS 1.4.13 contains a blind SQL injection vulnerability that allows authenticated attackers... | — | [CVE-2021-47980](https://github.com/advisories/GHSA-p5g4-2whh-fvpw) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | phpMyFAQ before 4.1.2 contains a sql injection vulnerability in CurrentUser::setTokenData that... | — | [CVE-2026-46359](https://github.com/advisories/GHSA-p9wc-4pjv-rg82) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | PHP Timeclock 1.04 contains time-based and boolean-based blind SQL injection vulnerabilities in... | — | [CVE-2021-47966](https://github.com/advisories/GHSA-c527-x2v3-x59w) | 2026-05-15 |
 | <span class="sev sev-medium">medium</span> | PostgreSQL Anonymizer contains a vulnerability that allows a user to gain superuser privileges by... | — | [CVE-2026-9617](https://github.com/advisories/GHSA-2qfw-46cx-cgv6) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | A high privileged remote attacker can exploit an unauthenticated SQL Injection vulnerability in... | — | [CVE-2026-40822](https://github.com/advisories/GHSA-h4f9-4gwx-v954) | 2026-05-27 |
 | <span class="sev sev-medium">medium</span> | The EnvíaloSimple: Email Marketing y Newsletters plugin for WordPress is vulnerable to time-based... | — | [CVE-2026-7618](https://github.com/advisories/GHSA-g4mx-fxx5-fjm6) | 2026-05-27 |
@@ -135,3 +138,4 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 12 · <span c
 | <span class="sev sev-medium">medium</span> | SQL injection in InfoScale VIOM before v9.1.3 allows remote attackers to escalate privileges. | — | [CVE-2026-44923](https://github.com/advisories/GHSA-4pj2-phc6-x4x6) | 2026-05-20 |
 | <span class="sev sev-medium">medium</span> | The Infility Global plugin for WordPress is vulnerable to SQL Injection via the 'orderby' and ... | — | [CVE-2026-8685](https://github.com/advisories/GHSA-9vr2-54wv-26g5) | 2026-05-20 |
 | <span class="sev sev-medium">medium</span> | The Read More &amp; Accordion plugin for WordPress is vulnerable to time-based blind SQL Injection... | — | [CVE-2026-7472](https://github.com/advisories/GHSA-xf5m-hv2x-626c) | 2026-05-20 |
+| <span class="sev sev-medium">medium</span> | The NEX-Forms – Ultimate Forms Plugin for WordPress plugin for WordPress is vulnerable to time... | — | [CVE-2026-7046](https://github.com/advisories/GHSA-h922-vh43-3575) | 2026-05-15 |

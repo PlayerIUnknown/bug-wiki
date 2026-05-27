@@ -2,12 +2,12 @@
 title: "File Inclusion"
 description: "9 recently disclosed File Inclusion advisories."
 sidebar:
-  order: 24
+  order: 26
   badge:
     text: "9"
 ---
 
-**9** advisories classified as **File Inclusion**, disclosed between **2026-05-16** and **2026-05-27**.
+**9** advisories classified as **File Inclusion**, disclosed between **2026-05-14** and **2026-05-27**.
 
 Severity breakdown: <span class="sev sev-high">high</span> 6 · <span class="sev sev-moderate">moderate</span> 3
 

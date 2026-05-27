@@ -1,15 +1,15 @@
 ---
 title: "Integer Overflow"
-description: "17 recently disclosed Integer Overflow advisories."
+description: "18 recently disclosed Integer Overflow advisories."
 sidebar:
   order: 21
   badge:
-    text: "17"
+    text: "18"
 ---
 
-**17** advisories classified as **Integer Overflow**, disclosed between **2026-05-16** and **2026-05-27**.
+**18** advisories classified as **Integer Overflow**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 2 · <span class="sev sev-high">high</span> 7 · <span class="sev sev-moderate">moderate</span> 4 · <span class="sev sev-low">low</span> 4
+Severity breakdown: <span class="sev sev-critical">critical</span> 2 · <span class="sev sev-high">high</span> 7 · <span class="sev sev-moderate">moderate</span> 4 · <span class="sev sev-low">low</span> 5
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -30,3 +30,4 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 2 · <span cl
 | <span class="sev sev-low">low</span> | ImageMagick: Division by Zero in binomial kernel | nuget: Magick.NET-Q16-AnyCPU | [GHSA-vf33-6r7x-66xx](https://github.com/advisories/GHSA-vf33-6r7x-66xx) | 2026-05-21 |
 | <span class="sev sev-low">low</span> | An integer underflow in the volxlate function in Netatalk 3.0.0 through 4.4.2 allows a local... | — | [CVE-2026-44069](https://github.com/advisories/GHSA-mgrr-xq8c-qfp2) | 2026-05-21 |
 | <span class="sev sev-low">low</span> | in OpenHarmony v6.0 and prior versions allow a local attacker cause DOS. | — | [CVE-2026-27781](https://github.com/advisories/GHSA-ghh2-q8rr-q487) | 2026-05-19 |
+| <span class="sev sev-low">low</span> | A compromised Trusted OS (TOS) driver could issue a malformed call that could potentially allow ... | — | [CVE-2021-26380](https://github.com/advisories/GHSA-fq4j-p777-724r) | 2026-05-15 |

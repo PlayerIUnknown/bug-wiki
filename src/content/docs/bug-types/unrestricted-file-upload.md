@@ -1,15 +1,15 @@
 ---
 title: "Unrestricted File Upload"
-description: "7 recently disclosed Unrestricted File Upload advisories."
+description: "10 recently disclosed Unrestricted File Upload advisories."
 sidebar:
-  order: 27
+  order: 24
   badge:
-    text: "7"
+    text: "10"
 ---
 
-**7** advisories classified as **Unrestricted File Upload**, disclosed between **2026-05-16** and **2026-05-27**.
+**10** advisories classified as **Unrestricted File Upload**, disclosed between **2026-05-14** and **2026-05-27**.
 
-Severity breakdown: <span class="sev sev-critical">critical</span> 7
+Severity breakdown: <span class="sev sev-critical">critical</span> 8 · <span class="sev sev-high">high</span> 2
 
 | Severity | Summary | Package | CVE / GHSA | Published |
 | --- | --- | --- | --- | --- |
@@ -20,3 +20,6 @@ Severity breakdown: <span class="sev sev-critical">critical</span> 7
 | <span class="sev sev-critical">critical</span> | The ProSolution WP Client plugin for WordPress is vulnerable to Arbitrary File Upload in versions... | — | [CVE-2026-6555](https://github.com/advisories/GHSA-pwg9-vp4w-mc97) | 2026-05-20 |
 | <span class="sev sev-critical">critical</span> | The Piotnet Forms plugin for WordPress is vulnerable to arbitrary file upload due to missing file... | — | [CVE-2026-4883](https://github.com/advisories/GHSA-rpxv-q36f-v8r2) | 2026-05-19 |
 | <span class="sev sev-critical">critical</span> | The Piotnet Addons for Elementor Pro plugin for WordPress is vulnerable to arbitrary file upload... | — | [CVE-2026-4885](https://github.com/advisories/GHSA-gjqr-fmw5-p2v4) | 2026-05-19 |
+| <span class="sev sev-critical">critical</span> | WordPress Plugin WP Super Edit 2.5.4 and earlier contains an unrestricted file upload... | — | [CVE-2021-47965](https://github.com/advisories/GHSA-7wfw-gfch-rf74) | 2026-05-15 |
+| <span class="sev sev-high">high</span> | HS Brand Logo Slider 2.1 contains an unrestricted file upload vulnerability that allows... | — | [CVE-2020-37227](https://github.com/advisories/GHSA-7487-8952-hmfc) | 2026-05-16 |
+| <span class="sev sev-high">high</span> | SzafirHost verifies the signature of the downloaded JAR file using class JarInputStream (reading... | — | [CVE-2026-44088](https://github.com/advisories/GHSA-j8f8-frc5-vgc6) | 2026-05-15 |
