@@ -1,0 +1,21 @@
+{
+  "name": "bug-wiki",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A wiki aggregating recently disclosed security research, grouped by bug type.",
+  "scripts": {
+    "fetch": "node scripts/fetch-advisories.mjs",
+    "generate": "node scripts/generate-content.mjs",
+    "build:data": "npm run fetch && npm run generate",
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.34.0",
+    "astro": "^5.7.0",
+    "sharp": "^0.34.0"
+  }
+}

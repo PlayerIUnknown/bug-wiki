@@ -1,0 +1,15 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# Note: data/advisories.json and the generated src/content/docs/bug-types/*
+# pages are committed as a buildable seed; CI regenerates them on each deploy.
+
+# misc
+.DS_Store
+*.log
+.env
+.env.*
