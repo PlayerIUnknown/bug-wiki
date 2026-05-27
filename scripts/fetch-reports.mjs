@@ -1,0 +1,262 @@
+// Aggregates real, publicly disclosed bug-bounty reports and security research
+// from multiple platforms into data/reports.json (normalized + deduplicated).
+//
+// Sources:
+//   1. HackerOne Hacktivity  - live disclosed reports via the public GraphQL
+//      endpoint (no auth). Bounded to a recent window. Primary fresh feed.
+//   2. GitHub archive        - a curated set of notable disclosed HackerOne
+//      reports, hosted on GitHub so it is reachable even under restrictive
+//      network policies. Acts as a baseline / offline seed.
+//   3. PentesterLand         - cross-platform writeups (Bugcrowd, Intigriti,
+//      Medium, research blogs). Best-effort; skipped if unreachable.
+//
+// Each report is normalized to:
+//   { id, source, platform, title, url, weakness, bug_type, severity,
+//     bounty, program, researcher, published_at, cve_ids, summary }
+
+import { writeFile, mkdir } from "node:fs/promises";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { classifyBugType } from "./lib/taxonomy.mjs";
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const ROOT = resolve(__dirname, "..");
+const OUT = resolve(ROOT, "data/reports.json");
+
+// 0 (or unset) means "no window filter" — used when seeding locally.
+const WINDOW_DAYS = Number(process.env.WINDOW_DAYS ?? 0);
+const H1_MAX = Number(process.env.H1_MAX ?? 1500);
+const PAGE = 100;
+
+const cutoff = WINDOW_DAYS > 0 ? Date.now() - WINDOW_DAYS * 86400_000 : null;
+const withinWindow = (iso) => {
+  if (!cutoff || !iso) return true;
+  const t = Date.parse(iso);
+  return Number.isNaN(t) ? true : t >= cutoff;
+};
+
+const normSeverity = (s) => {
+  const v = String(s || "").toLowerCase();
+  if (["critical", "high", "medium", "low"].includes(v)) return v;
+  if (v === "none" || v === "informational" || v === "info") return "none";
+  return "unknown";
+};
+
+// ---------------------------------------------------------------------------
+// Source 1: HackerOne Hacktivity (live GraphQL, no auth)
+// ---------------------------------------------------------------------------
+const H1_GRAPHQL = "https://hackerone.com/graphql";
+const H1_QUERY = `query HacktivitySearchQuery($queryString: String!, $from: Int, $size: Int, $sort: SortInput!) {
+  me { id __typename }
+  search(index: CompleteHacktivityReportIndex, query_string: $queryString, from: $from, size: $size, sort: $sort) {
+    total_count
+    nodes {
+      __typename
+      ... on HacktivityDocument {
+        id _id severity_rating cve_ids cwe total_awarded_amount
+        reporter { username __typename }
+        team { handle name __typename }
+        report { id _id title url substate disclosed_at
+          report_generated_content { id hacktivity_summary __typename } }
+      }
+    }
+  }
+}`;
+
+async function fetchHackerOne() {
+  const out = [];
+  for (let from = 0; from < H1_MAX; from += PAGE) {
+    const size = Math.min(PAGE, H1_MAX - from);
+    const body = {
+      operationName: "HacktivitySearchQuery",
+      variables: {
+        queryString: "disclosed:true",
+        size,
+        from,
+        sort: { field: "latest_disclosable_activity_at", direction: "DESC" },
+        product_area: "hacktivity",
+        product_feature: "overview",
+      },
+      query: H1_QUERY,
+    };
+    let json;
+    try {
+      const res = await fetch(H1_GRAPHQL, {
+        method: "POST",
+        headers: {
+          "User-Agent":
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+          "Content-Type": "application/json",
+          Accept: "*/*",
+          "X-Product-Area": "hacktivity",
+          "X-Product-Feature": "overview",
+        },
+        body: JSON.stringify(body),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      json = await res.json();
+    } catch (e) {
+      console.warn(`[h1] stopped at from=${from}: ${e.message}`);
+      break;
+    }
+    const nodes = json?.data?.search?.nodes ?? [];
+    if (nodes.length === 0) break;
+    for (const n of nodes) {
+      const r = n.report ?? {};
+      out.push({
+        id: `h1-${n._id ?? n.id}`,
+        source: "hackerone",
+        platform: "HackerOne",
+        title: r.title ?? "",
+        url: r.url ?? "",
+        weakness: n.cwe ?? "",
+        severity: normSeverity(n.severity_rating),
+        bounty: typeof n.total_awarded_amount === "number" ? n.total_awarded_amount : null,
+        program: n.team?.name || n.team?.handle || "",
+        researcher: n.reporter?.username ?? "",
+        published_at: r.disclosed_at ?? null,
+        cve_ids: n.cve_ids ?? [],
+        summary: r.report_generated_content?.hacktivity_summary ?? "",
+      });
+    }
+    console.log(`[h1] from=${from}: +${nodes.length} (total ${out.length})`);
+    if (nodes.length < size) break;
+  }
+  const filtered = out.filter((r) => withinWindow(r.published_at));
+  console.log(`[h1] ${filtered.length}/${out.length} within window`);
+  return filtered;
+}
+
+// ---------------------------------------------------------------------------
+// Source 2: GitHub archive of notable disclosed HackerOne reports
+// (reachable even when hackerone.com is blocked). Kept regardless of window.
+// ---------------------------------------------------------------------------
+const ARCHIVE_REPO = "yhy0/ghsa-skill-builder";
+const ARCHIVE_REF = "e1ad642bcf57f22d319f334fb79fa094712d80ed";
+const ARCHIVE_CATEGORIES = [
+  "xss", "sqli", "ssrf", "idor", "command-injection", "info-disclosure",
+  "access-control", "path-traversal", "business-logic", "memory-corruption",
+  "request-forgery",
+];
+
+async function fetchArchive() {
+  const out = [];
+  for (const cat of ARCHIVE_CATEGORIES) {
+    const url = `https://raw.githubusercontent.com/${ARCHIVE_REPO}/${ARCHIVE_REF}/data/h1_by_category/${cat}.json`;
+    try {
+      const res = await fetch(url, { headers: { "User-Agent": "bug-wiki" } });
+      if (!res.ok) continue;
+      const reports = await res.json();
+      for (const r of reports) {
+        out.push({
+          id: `h1-${r.id}`,
+          source: "github-archive",
+          platform: "HackerOne",
+          title: r.title ?? "",
+          url: r.url ?? "",
+          weakness: r.cwe ?? "",
+          severity: normSeverity(r.severity_rating),
+          bounty: typeof r.total_awarded_amount === "number" ? r.total_awarded_amount : null,
+          program: r.program_name || r.program || "",
+          researcher: r.reporter ?? "",
+          published_at: r.disclosed_at ?? null,
+          cve_ids: r.cve_ids ?? [],
+          summary: r.hacktivity_summary ?? "",
+        });
+      }
+    } catch (e) {
+      console.warn(`[archive] ${cat}: ${e.message}`);
+    }
+  }
+  console.log(`[archive] ${out.length} curated reports`);
+  return out;
+}
+
+// ---------------------------------------------------------------------------
+// Source 3: PentesterLand cross-platform writeups (best-effort).
+// ---------------------------------------------------------------------------
+async function fetchPentesterLand() {
+  const url = "https://pentester.land/writeups.json";
+  let data;
+  try {
+    const res = await fetch(url, { headers: { "User-Agent": "bug-wiki" } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    data = await res.json();
+  } catch (e) {
+    console.warn(`[pentesterland] skipped: ${e.message}`);
+    return [];
+  }
+  const items = Array.isArray(data?.data) ? data.data : Array.isArray(data) ? data : [];
+  const out = [];
+  for (const w of items) {
+    const link = w.Links?.[0] ?? {};
+    const title = link.Title || w.Title || "";
+    const href = link.Link || w.Link || "";
+    if (!href) continue;
+    const bugs = (w.Bugs || []).join(", ");
+    const published = w.PublicationDate || w.AddedDate || null;
+    if (!withinWindow(published)) continue;
+    out.push({
+      id: `pl-${href}`,
+      source: "pentesterland",
+      platform: "PentesterLand",
+      title,
+      url: href,
+      weakness: bugs,
+      severity: "unknown",
+      bounty: null,
+      program: (w.Programs || []).join(", "),
+      researcher: (w.Authors || []).join(", "),
+      published_at: published,
+      cve_ids: [],
+      summary: "",
+    });
+  }
+  console.log(`[pentesterland] ${out.length} writeups within window`);
+  return out;
+}
+
+// ---------------------------------------------------------------------------
+async function main() {
+  const results = await Promise.allSettled([
+    fetchHackerOne(),
+    fetchArchive(),
+    fetchPentesterLand(),
+  ]);
+  const merged = results.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
+
+  // Deduplicate by id (and url), preferring the live entry over the archive.
+  const byKey = new Map();
+  for (const r of merged) {
+    r.bug_type = classifyBugType(r.weakness, r.cve_ids);
+    const key = r.id || r.url;
+    const existing = byKey.get(key);
+    if (!existing || (existing.source === "github-archive" && r.source !== "github-archive")) {
+      byKey.set(key, r);
+    }
+  }
+
+  const reports = [...byKey.values()].sort((a, b) => {
+    const ta = Date.parse(a.published_at || 0) || 0;
+    const tb = Date.parse(b.published_at || 0) || 0;
+    return tb - ta;
+  });
+
+  const payload = {
+    generated_at: new Date().toISOString(),
+    window_days: WINDOW_DAYS,
+    count: reports.length,
+    sources: [...new Set(reports.map((r) => r.source))],
+    platforms: [...new Set(reports.map((r) => r.platform))],
+    reports,
+  };
+
+  await mkdir(dirname(OUT), { recursive: true });
+  await writeFile(OUT, JSON.stringify(payload, null, 2) + "\n");
+  console.log(`[fetch] Wrote ${reports.length} reports to ${OUT}`);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

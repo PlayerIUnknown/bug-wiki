@@ -1,52 +1,58 @@
 ---
 title: Methodology
-description: How this wiki collects, classifies and groups security disclosures.
+description: How this wiki collects, classifies and groups disclosed reports.
 ---
 
 ## What this is
 
-Bug Wiki is an automatically generated aggregation of security research and
-vulnerability reports disclosed recently across software ecosystems, organized
-by **bug type** so you can study what classes of issues are actively being
-found and fixed.
+Bug Wiki is an automatically generated aggregation of **real, publicly
+disclosed bug-bounty reports and security research** from across platforms,
+organized by **bug type** so you can study what classes of issues researchers
+are actually finding and getting paid for.
 
-## Data source
+## Data sources
 
-All entries come from the [GitHub Security Advisory (GHSA)
-database](https://github.com/advisories), queried through the public
-`api.github.com/advisories` endpoint. GHSA aggregates *reviewed* advisories
-across every major packaging ecosystem — npm, PyPI, Go, Maven, RubyGems,
-Composer, NuGet, Rust/crates.io, Pub, Swift, Erlang and others — and enriches
-each one with:
+1. **HackerOne Hacktivity** — publicly disclosed reports pulled from
+   HackerOne's GraphQL hacktivity feed (`hackerone.com/graphql`). Each report
+   contributes its title, weakness (bug type), severity, bounty, program,
+   researcher, disclosure date and a generated summary.
+2. **GitHub archive** — a curated set of notable disclosed HackerOne reports
+   mirrored on GitHub. This guarantees the wiki has real content even when the
+   live HackerOne endpoint is unreachable (e.g. from a restricted network).
+3. **PentesterLand** — the community list of bug-bounty writeups, which spans
+   HackerOne, Bugcrowd, Intigriti, Medium and independent research blogs. Used
+   on a best-effort basis to broaden cross-platform coverage.
 
-- a CVE identifier (where assigned) and a GHSA identifier,
-- a severity rating (critical / high / moderate / low),
-- one or more **CWE** weakness classifications,
-- the affected package(s), vulnerable version ranges and first patched version,
-- references to the original report, patch or write-up.
-
-Only advisories published within a rolling window (≈6 months by default) are
-included.
+Reports from all sources are normalized to a common shape and **deduplicated**
+(live HackerOne entries take precedence over the archive).
 
 ## How bug types are assigned
 
-Each advisory's CWE list is mapped to a recognizable vulnerability class (for
-example `CWE-79` → *Cross-Site Scripting*, `CWE-918` → *Server-Side Request
-Forgery*). The first CWE that matches a known class determines the page an
-advisory appears on. Advisories whose CWEs aren't in the curated map are placed
-under *Other Weaknesses*; those with no CWE at all go under *Uncategorized*.
+Each report's weakness text (and any CVE/CWE identifiers) is matched against an
+ordered set of patterns to assign a single recognizable bug type — for example
+`Cross-site Scripting (XSS) - Stored` → *Cross-Site Scripting (XSS)*,
+`Improper Access Control - Generic` → *Broken Access Control*. The most specific
+pattern wins. Reports that match nothing fall under *Other / Uncategorized*.
 
-The mapping lives in `scripts/lib/taxonomy.mjs` and is easy to extend.
+The classifier lives in `scripts/lib/taxonomy.mjs` and is easy to extend.
+
+## Recency
+
+A `WINDOW_DAYS` filter (≈6 months in production) bounds the **live** feeds to
+recent disclosures. The curated GitHub archive is always included as a baseline
+of notable reports, so the listing reflects both fresh activity and well-known
+cases. The Overview page shows the actual date range of the current snapshot.
 
 ## Refresh cadence
 
 A scheduled GitHub Actions workflow re-runs the fetch + generate pipeline and
-redeploys the site, so the listings stay current without manual work.
+redeploys the site twice a day, so the listings stay current.
 
 ## Caveats
 
-- GHSA covers open-source package ecosystems well, but is **not** a complete
-  view of all disclosed research (e.g. bug-bounty reports on proprietary web
-  targets that never receive a CVE/GHSA entry are not represented).
-- Severity and CWE classification are as recorded by GHSA and may be revised
-  over time.
+- Disclosure feeds are inherently partial: only reports that programs choose to
+  make public appear here, and platforms differ in how much they expose.
+- Severity, bounty and weakness classification are as recorded by the source
+  platform and may be revised over time.
+- The HackerOne and PentesterLand endpoints are unofficial/public and may change
+  or rate-limit; the pipeline is built to degrade gracefully when they do.

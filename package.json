@@ -5,7 +5,7 @@
   "type": "module",
   "description": "A wiki aggregating recently disclosed security research, grouped by bug type.",
   "scripts": {
-    "fetch": "node scripts/fetch-advisories.mjs",
+    "fetch": "node scripts/fetch-reports.mjs",
     "generate": "node scripts/generate-content.mjs",
     "build:data": "npm run fetch && npm run generate",
     "dev": "astro dev",

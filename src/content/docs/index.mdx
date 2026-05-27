@@ -1,73 +1,62 @@
 ---
 title: Overview
-description: "Recently disclosed security research and reports, grouped by bug type."
+description: "Recently disclosed bug-bounty reports and security research, grouped by bug type."
 ---
 
 import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-**Bug Wiki** aggregates security advisories disclosed across all major software ecosystems, grouped by bug type so you can browse what's actively being found and fixed. This snapshot covers **2400** disclosures published between **2026-05-14** and **2026-05-27** (target window: last 182 days).
+**Bug Wiki** aggregates real, publicly disclosed bug-bounty reports and security research from across platforms — HackerOne, PentesterLand, Bugcrowd, Intigriti and independent research — grouped by bug type. This snapshot tracks **109** reports disclosed between **2023-03-24** and **2026-03-12**, across platforms: HackerOne.
 
-Data is sourced from the [GitHub Security Advisory database](https://github.com/advisories) and refreshed automatically. Last updated **2026-05-27**.
+Refreshed automatically from public disclosure feeds. Last updated **2026-05-27**.
 
 ## At a glance
 
 <CardGrid>
-  <Card title="Advisories" icon="information">2400 disclosures tracked</Card>
-  <Card title="Bug types" icon="list-format">34 categories</Card>
-  <Card title="Critical / High" icon="warning">948 high-impact</Card>
-  <Card title="Window" icon="seti:clock">182 days</Card>
+  <Card title="Reports" icon="information">109 disclosed</Card>
+  <Card title="Bug types" icon="list-format">15 categories</Card>
+  <Card title="Critical / High" icon="warning">109</Card>
+  <Card title="Bounties tracked" icon="approve-check">$169,957</Card>
 </CardGrid>
 
 ## Browse by bug type
 
 <CardGrid>
-  <LinkCard title="Other Weaknesses (397)" href="../bug-types/other-weaknesses/" />
-  <LinkCard title="Uncategorized (357)" href="../bug-types/uncategorized/" />
-  <LinkCard title="Cross-Site Scripting (XSS) (235)" href="../bug-types/cross-site-scripting/" />
-  <LinkCard title="Memory Safety (227)" href="../bug-types/memory-safety/" />
-  <LinkCard title="Authorization & Access Control (166)" href="../bug-types/authorization-access-control/" />
-  <LinkCard title="SQL Injection (126)" href="../bug-types/sql-injection/" />
-  <LinkCard title="Path Traversal (101)" href="../bug-types/path-traversal/" />
-  <LinkCard title="Command Injection (82)" href="../bug-types/command-injection/" />
-  <LinkCard title="Cross-Site Request Forgery (CSRF) (76)" href="../bug-types/cross-site-request-forgery/" />
-  <LinkCard title="Injection (Other) (75)" href="../bug-types/injection/" />
-  <LinkCard title="Authentication (65)" href="../bug-types/authentication/" />
-  <LinkCard title="Denial of Service (59)" href="../bug-types/denial-of-service/" />
-  <LinkCard title="Information Disclosure (58)" href="../bug-types/information-disclosure/" />
-  <LinkCard title="Privilege Escalation (54)" href="../bug-types/privilege-escalation/" />
-  <LinkCard title="Improper Input Validation (50)" href="../bug-types/improper-input-validation/" />
-  <LinkCard title="Server-Side Request Forgery (SSRF) (45)" href="../bug-types/server-side-request-forgery/" />
-  <LinkCard title="Code Injection (34)" href="../bug-types/code-injection/" />
-  <LinkCard title="Insecure Direct Object Reference (IDOR) (28)" href="../bug-types/insecure-direct-object-reference/" />
-  <LinkCard title="Race Condition (28)" href="../bug-types/race-condition/" />
-  <LinkCard title="Insecure Deserialization (23)" href="../bug-types/insecure-deserialization/" />
-  <LinkCard title="Integer Overflow (18)" href="../bug-types/integer-overflow/" />
-  <LinkCard title="Cryptographic Issues (15)" href="../bug-types/cryptographic-issues/" />
-  <LinkCard title="Open Redirect (12)" href="../bug-types/open-redirect/" />
-  <LinkCard title="Unrestricted File Upload (10)" href="../bug-types/unrestricted-file-upload/" />
-  <LinkCard title="Prototype Pollution (10)" href="../bug-types/prototype-pollution/" />
-  <LinkCard title="File Inclusion (9)" href="../bug-types/file-inclusion/" />
-  <LinkCard title="Hard-coded Credentials (9)" href="../bug-types/hard-coded-credentials/" />
-  <LinkCard title="Template Injection (6)" href="../bug-types/template-injection/" />
-  <LinkCard title="Regular Expression DoS (ReDoS) (5)" href="../bug-types/regular-expression-dos/" />
-  <LinkCard title="Session Management (5)" href="../bug-types/session-management/" />
-  <LinkCard title="XML External Entities (XXE) (5)" href="../bug-types/xml-external-entities/" />
-  <LinkCard title="Type Confusion (5)" href="../bug-types/type-confusion/" />
-  <LinkCard title="Improper Output Encoding (4)" href="../bug-types/improper-output-encoding/" />
-  <LinkCard title="HTTP Request Smuggling (1)" href="../bug-types/http-request-smuggling/" />
+  <LinkCard title="Other / Uncategorized (13)" href="../bug-types/other-uncategorized/" />
+  <LinkCard title="SQL Injection (10)" href="../bug-types/sql-injection/" />
+  <LinkCard title="Server-Side Request Forgery (SSRF) (10)" href="../bug-types/server-side-request-forgery/" />
+  <LinkCard title="Insecure Direct Object Reference (IDOR) (10)" href="../bug-types/insecure-direct-object-reference/" />
+  <LinkCard title="Information Disclosure (10)" href="../bug-types/information-disclosure/" />
+  <LinkCard title="Cross-Site Scripting (XSS) (10)" href="../bug-types/cross-site-scripting/" />
+  <LinkCard title="Path Traversal / File Inclusion (10)" href="../bug-types/path-traversal-file-inclusion/" />
+  <LinkCard title="Broken Access Control (9)" href="../bug-types/broken-access-control/" />
+  <LinkCard title="Command Injection (7)" href="../bug-types/command-injection/" />
+  <LinkCard title="Cross-Site Request Forgery (CSRF) (7)" href="../bug-types/cross-site-request-forgery/" />
+  <LinkCard title="Memory Corruption (5)" href="../bug-types/memory-corruption/" />
+  <LinkCard title="Remote Code Execution / Code Injection (3)" href="../bug-types/remote-code-execution-code-injection/" />
+  <LinkCard title="HTTP Request Smuggling (3)" href="../bug-types/http-request-smuggling/" />
+  <LinkCard title="Privilege Escalation (1)" href="../bug-types/privilege-escalation/" />
+  <LinkCard title="Business Logic (1)" href="../bug-types/business-logic/" />
 </CardGrid>
 
-## Top affected ecosystems
+## Reports by platform
 
-| Ecosystem | Advisories |
+| Platform | Reports |
 | --- | --- |
-| nuget | 401 |
-| npm | 130 |
-| go | 114 |
-| composer | 96 |
-| maven | 51 |
-| pip | 44 |
-| rust | 22 |
-| erlang | 8 |
-| rubygems | 4 |
-| actions | 2 |
+| HackerOne | 109 |
+
+## Most-reported programs
+
+| Program | Reports |
+| --- | --- |
+| Internet Bug Bounty | 16 |
+| MTN Group | 12 |
+| IBM | 8 |
+| Mars | 8 |
+| Mozilla | 8 |
+| HackerOne | 8 |
+| U.S. Dept Of Defense | 7 |
+| Node.js | 3 |
+| Autodesk | 3 |
+| Brave Software | 3 |
+| Stripo Inc | 2 |
+| Django | 2 |

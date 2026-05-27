@@ -1,16 +1,18 @@
 ---
 title: "HTTP Request Smuggling"
-description: "1 recently disclosed HTTP Request Smuggling advisories."
+description: "3 disclosed HTTP Request Smuggling reports."
 sidebar:
-  order: 34
+  order: 13
   badge:
-    text: "1"
+    text: "3"
 ---
 
-**1** advisories classified as **HTTP Request Smuggling**, disclosed between **2026-05-14** and **2026-05-27**.
+**3** disclosed reports classified as **HTTP Request Smuggling**.
 
-Severity breakdown: <span class="sev sev-high">high</span> 1
+Severity breakdown: <span class="sev sev-high">high</span> 3
 
-| Severity | Summary | Package | CVE / GHSA | Published |
-| --- | --- | --- | --- | --- |
-| <span class="sev sev-high">high</span> | IBM Web Server Plug-ins for WebSphere Application Server and WebSphere Liberty 8.5, 9.0 IBM... | — | [CVE-2026-8620](https://github.com/advisories/GHSA-qwgm-xj6f-w5v6) | 2026-05-26 |
+| Severity | Report | Program | Researcher | Bounty | Platform | Disclosed |
+| --- | --- | --- | --- | --- | --- | --- |
+| <span class="sev sev-high">high</span> | [Request Smuggling in Apache Tomcat (Important, CVE-2023-45648)](https://hackerone.com/reports/2299692) | Internet Bug Bounty | mukeran | $4,660 | HackerOne | 2024-02-07 |
+| <span class="sev sev-high">high</span> | [CVE-2024-21733 Apache Tomcat HTTP Request Smuggling (Client- Side Desync) (CWE: 444)](https://hackerone.com/reports/2327341) | Internet Bug Bounty | xer0dayz | $4,660 | HackerOne | 2024-01-29 |
+| <span class="sev sev-high">high</span> | [Possibility of Request smuggling attack](https://hackerone.com/reports/2280391) | Internet Bug Bounty | aimotonorihito | $4,660 | HackerOne | 2023-12-22 |

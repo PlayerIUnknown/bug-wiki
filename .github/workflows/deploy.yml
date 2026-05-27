@@ -32,13 +32,12 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Fetch advisories and generate content
+      - name: Fetch disclosed reports and generate content
         env:
-          # Built-in token raises the GHSA API rate limit to 5000/hr.
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Recency window applied to live feeds (HackerOne, PentesterLand).
           WINDOW_DAYS: "182"
-          # ~200 advisories/day over the window; 400 pages (40k) is ample headroom.
-          MAX_PAGES: "400"
+          # Max HackerOne hacktivity reports to page through (newest first).
+          H1_MAX: "2000"
         run: npm run build:data
 
       - name: Configure Pages
