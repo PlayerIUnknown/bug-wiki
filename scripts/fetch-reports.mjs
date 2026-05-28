@@ -18,6 +18,7 @@ import { writeFile, mkdir } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { classifyBugType } from "./lib/taxonomy.mjs";
+import { redact } from "./lib/redact.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -116,7 +117,7 @@ async function fetchHackerOne() {
         researcher: n.reporter?.username ?? "",
         published_at: r.disclosed_at ?? null,
         cve_ids: n.cve_ids ?? [],
-        summary: r.report_generated_content?.hacktivity_summary ?? "",
+        summary: redact(r.report_generated_content?.hacktivity_summary ?? ""),
       });
     }
     console.log(`[h1] from=${from}: +${nodes.length} (total ${out.length})`);
@@ -161,7 +162,7 @@ async function fetchArchive() {
           researcher: r.reporter ?? "",
           published_at: r.disclosed_at ?? null,
           cve_ids: r.cve_ids ?? [],
-          summary: r.hacktivity_summary ?? "",
+          summary: redact(r.hacktivity_summary ?? ""),
         });
       }
     } catch (e) {
@@ -217,6 +218,77 @@ async function fetchPentesterLand() {
 }
 
 // ---------------------------------------------------------------------------
+// Enrichment: pull each report's full vulnerability_information (the
+// researcher's writeup) from HackerOne's per-report JSON endpoint, with a
+// GitHub mirror as fallback for environments that block hackerone.com.
+// ---------------------------------------------------------------------------
+const MIRROR_REPO = "Arshiya0x7/H1_Reports";
+const MIRROR_REF = "main";
+const ENRICH_CONCURRENCY = 6;
+
+async function fetchWriteup(report) {
+  const idMatch = String(report.id).match(/h1-(\d+)/);
+  if (!idMatch) return null;
+  const id = idMatch[1];
+
+  const sources = [
+    {
+      label: "h1",
+      url: `https://hackerone.com/reports/${id}.json`,
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+        Accept: "application/json",
+      },
+    },
+    {
+      label: "mirror",
+      url: `https://raw.githubusercontent.com/${MIRROR_REPO}/${MIRROR_REF}/Reports/${id}.json`,
+      headers: { "User-Agent": "bug-wiki" },
+    },
+  ];
+
+  for (const src of sources) {
+    try {
+      const res = await fetch(src.url, { headers: src.headers });
+      if (!res.ok) continue;
+      const data = await res.json();
+      const text = (data?.vulnerability_information || "").trim();
+      if (text) return { text: redact(text), source: src.label };
+    } catch {
+      /* try next source */
+    }
+  }
+  return null;
+}
+
+async function enrichWriteups(reports) {
+  let done = 0;
+  let found = 0;
+  const queue = reports.slice();
+
+  async function worker() {
+    while (queue.length) {
+      const r = queue.shift();
+      const w = await fetchWriteup(r);
+      if (w) {
+        r.writeup = w.text;
+        r.writeup_source = w.source;
+        found += 1;
+      }
+      done += 1;
+      if (done % 25 === 0) {
+        console.log(`[enrich] ${done}/${reports.length} (writeups: ${found})`);
+      }
+    }
+  }
+  await Promise.all(
+    Array.from({ length: ENRICH_CONCURRENCY }, () => worker()),
+  );
+  console.log(`[enrich] done: ${found}/${reports.length} reports have full writeup`);
+}
+
+// ---------------------------------------------------------------------------
 async function main() {
   const results = await Promise.allSettled([
     fetchHackerOne(),
@@ -241,6 +313,11 @@ async function main() {
     const tb = Date.parse(b.published_at || 0) || 0;
     return tb - ta;
   });
+
+  // Best-effort: enrich each report with its full writeup (vulnerability_information).
+  if (process.env.SKIP_ENRICH !== "1") {
+    await enrichWriteups(reports);
+  }
 
   const payload = {
     generated_at: new Date().toISOString(),
