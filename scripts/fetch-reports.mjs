@@ -19,6 +19,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { classifyBugType } from "./lib/taxonomy.mjs";
 import { redact } from "./lib/redact.mjs";
+import { extractArticleText } from "./lib/extract.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -27,6 +28,8 @@ const OUT = resolve(ROOT, "data/reports.json");
 // 0 (or unset) means "no window filter" — used when seeding locally.
 const WINDOW_DAYS = Number(process.env.WINDOW_DAYS ?? 0);
 const H1_MAX = Number(process.env.H1_MAX ?? 1500);
+const PL_MAX = Number(process.env.PL_MAX ?? 300);
+const PL_CONCURRENCY = 6;
 const PAGE = 100;
 
 const cutoff = WINDOW_DAYS > 0 ? Date.now() - WINDOW_DAYS * 86400_000 : null;
@@ -174,7 +177,9 @@ async function fetchArchive() {
 }
 
 // ---------------------------------------------------------------------------
-// Source 3: PentesterLand cross-platform writeups (best-effort).
+// Source 3: PentesterLand cross-platform writeups (Bugcrowd, Intigriti,
+// Medium, research blogs). Fetches the master writeups.json then pulls each
+// linked article's text so it can be embedded inline. Best-effort.
 // ---------------------------------------------------------------------------
 async function fetchPentesterLand() {
   const url = "https://pentester.land/writeups.json";
@@ -184,26 +189,27 @@ async function fetchPentesterLand() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
   } catch (e) {
-    console.warn(`[pentesterland] skipped: ${e.message}`);
+    console.warn(`[pentesterland] skipped (index): ${e.message}`);
     return [];
   }
   const items = Array.isArray(data?.data) ? data.data : Array.isArray(data) ? data : [];
-  const out = [];
+
+  // Normalize first, filter to window, sort newest first, cap.
+  const entries = [];
   for (const w of items) {
-    const link = w.Links?.[0] ?? {};
+    const link = (w.Links && w.Links[0]) || {};
     const title = link.Title || w.Title || "";
     const href = link.Link || w.Link || "";
     if (!href) continue;
-    const bugs = (w.Bugs || []).join(", ");
     const published = w.PublicationDate || w.AddedDate || null;
     if (!withinWindow(published)) continue;
-    out.push({
+    entries.push({
       id: `pl-${href}`,
       source: "pentesterland",
-      platform: "PentesterLand",
+      platform: detectPlatform(href),
       title,
       url: href,
-      weakness: bugs,
+      weakness: (w.Bugs || []).join(", "),
       severity: "unknown",
       bounty: null,
       program: (w.Programs || []).join(", "),
@@ -213,8 +219,71 @@ async function fetchPentesterLand() {
       summary: "",
     });
   }
-  console.log(`[pentesterland] ${out.length} writeups within window`);
-  return out;
+  entries.sort((a, b) => Date.parse(b.published_at || 0) - Date.parse(a.published_at || 0));
+  const selected = entries.slice(0, PL_MAX);
+  console.log(`[pentesterland] ${entries.length} in window, fetching ${selected.length} article texts...`);
+
+  // Fetch each linked article and extract text content.
+  let done = 0;
+  let withText = 0;
+  const queue = selected.slice();
+  async function worker() {
+    while (queue.length) {
+      const r = queue.shift();
+      const text = await fetchArticleText(r.url);
+      if (text) {
+        r.writeup = redact(text);
+        r.writeup_source = "article";
+        withText += 1;
+      }
+      done += 1;
+      if (done % 25 === 0) {
+        console.log(`[pentesterland] ${done}/${selected.length} (with text: ${withText})`);
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: PL_CONCURRENCY }, () => worker()));
+  console.log(`[pentesterland] done: ${withText}/${selected.length} writeups have inline article text`);
+  return selected;
+}
+
+function detectPlatform(url) {
+  try {
+    const h = new URL(url).hostname.toLowerCase();
+    if (h.includes("hackerone.com")) return "HackerOne";
+    if (h.includes("bugcrowd.com")) return "Bugcrowd";
+    if (h.includes("intigriti.com")) return "Intigriti";
+    if (h.includes("medium.com")) return "Medium";
+    if (h.includes("infosecwriteups.com")) return "InfoSec Writeups";
+    if (h.includes("hackerone.com") || h.includes("h1.")) return "HackerOne";
+    return h;
+  } catch {
+    return "Web";
+  }
+}
+
+async function fetchArticleText(url) {
+  const controller = new AbortController();
+  const t = setTimeout(() => controller.abort(), 25000);
+  try {
+    const res = await fetch(url, {
+      headers: {
+        "User-Agent":
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        Accept: "text/html,application/xhtml+xml",
+        "Accept-Language": "en-US,en;q=0.9",
+      },
+      signal: controller.signal,
+      redirect: "follow",
+    });
+    if (!res.ok) return null;
+    const html = await res.text();
+    return extractArticleText(html) || null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(t);
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -297,13 +366,15 @@ async function main() {
   ]);
   const merged = results.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
 
-  // Deduplicate by id (and url), preferring the live entry over the archive.
+  // Deduplicate by URL (canonical), preferring entries that already have
+  // an inline writeup, then live HackerOne over the static GitHub archive.
+  const richness = (r) => (r.writeup ? 3 : 0) + (r.source === "hackerone" ? 2 : 0) + (r.source === "pentesterland" ? 1 : 0);
   const byKey = new Map();
   for (const r of merged) {
     r.bug_type = classifyBugType(r.weakness, r.cve_ids);
-    const key = r.id || r.url;
+    const key = (r.url || r.id || "").toLowerCase();
     const existing = byKey.get(key);
-    if (!existing || (existing.source === "github-archive" && r.source !== "github-archive")) {
+    if (!existing || richness(r) > richness(existing)) {
       byKey.set(key, r);
     }
   }
