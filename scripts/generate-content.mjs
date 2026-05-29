@@ -199,7 +199,7 @@ async function writeIndex({ reports, generated_at, platforms, coverage, orderedT
     "<CardGrid>",
     ...orderedTypes.map(
       ([type, list]) =>
-        `  <LinkCard title=${JSON.stringify(`${type} (${list.length})`)} href="../bug-types/${slugForBugType(type)}/" />`,
+        `  <LinkCard title=${JSON.stringify(`${type} (${list.length})`)} href="bug-types/${slugForBugType(type)}/" />`,
     ),
     "</CardGrid>",
     "",
